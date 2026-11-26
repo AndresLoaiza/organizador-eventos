@@ -1,89 +1,8 @@
 {
-  "verificado": "2026-11-19",
+  "verificado": "2026-11-26",
   "ciudad": "Medellín",
-  "nota": "Películas con función subtitulada o en idioma original en Medellín entre hoy y la próxima semana (ópera, ballet, teatro y documentales de arte: los próximos 120 días). Cine Colombia leída el 2026-11-19; las otras salas, el 2026-11-10. Cada botón abre la sala en vivo para ver horarios.",
+  "nota": "Películas con función subtitulada o en idioma original en Medellín entre hoy y la próxima semana (ópera, ballet, teatro y documentales de arte: los próximos 120 días). Cine Colombia leída el 2026-11-26; las otras salas, el 2026-11-10. Cada botón abre la sala en vivo para ver horarios.",
   "peliculas": [
-    {
-      "titulo": "Wildwood",
-      "original": "Wildwood",
-      "slug": "wildwood",
-      "generos": [
-        "Animación",
-        "Drama"
-      ],
-      "duracion": 132,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Viva Envigado",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/wildwood"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 21:40",
-            "2026-11-11 21:40"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/wildwood"
-        },
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-15"
-          ],
-          "funciones": [
-            "2026-11-10 17:00",
-            "2026-11-15 14:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-15",
-            "2026-11-16"
-          ],
-          "funciones": [
-            "2026-11-15 18:30",
-            "2026-11-16 20:10"
-          ],
-          "url": "https://www.elmamm.org/producto/wildwood/"
-        }
-      ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt2056785",
-        "nota": 8.6,
-        "votos": 31550
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
     {
       "titulo": "Avengers: Doomsday",
       "original": "Avengers: Doomsday",
@@ -261,7 +180,7 @@
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Molinos · Oviedo · Viva Envigado",
+          "sede": "Molinos · Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
@@ -347,6 +266,70 @@
       "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931"
     },
     {
+      "titulo": "Wildwood",
+      "original": "Wildwood",
+      "slug": "wildwood",
+      "donde": [
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-10",
+            "2026-11-11"
+          ],
+          "funciones": [
+            "2026-11-10 21:40",
+            "2026-11-11 21:40"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/wildwood"
+        },
+        {
+          "cadena": "Colombo Americano",
+          "sede": "Colombo Americano, sala 1",
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "fechas": [
+            "2026-11-10",
+            "2026-11-15"
+          ],
+          "funciones": [
+            "2026-11-10 17:00",
+            "2026-11-15 14:00"
+          ],
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+        },
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-15",
+            "2026-11-16"
+          ],
+          "funciones": [
+            "2026-11-15 18:30",
+            "2026-11-16 20:10"
+          ],
+          "url": "https://www.elmamm.org/producto/wildwood/"
+        }
+      ],
+      "generos": [
+        "Animación"
+      ],
+      "duracion": 135,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt2056785",
+        "nota": 8.6,
+        "votos": 34310
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
       "titulo": "Caballo Salvaje Nueve",
       "original": "Caballo Salvaje Nueve",
       "slug": "caballo-salvaje-nueve",
@@ -391,62 +374,10 @@
       "imdb": {
         "id": "tt15799564",
         "nota": 8.1,
-        "votos": 21986,
+        "votos": 27930,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Clayface",
-      "original": "Clayface",
-      "slug": "clayface",
-      "generos": [
-        "Terror",
-        "Suspenso"
-      ],
-      "duracion": 110,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Viva Envigado",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/clayface"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 19:10",
-            "2026-11-10 22:15",
-            "2026-11-11 19:10",
-            "2026-11-11 22:15"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/clayface"
-        }
-      ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt34890576",
-        "nota": 7.5,
-        "votos": 54231
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Digger",
@@ -488,7 +419,7 @@
       "imdb": {
         "id": "tt31450459",
         "nota": 7.5,
-        "votos": 48354
+        "votos": 48889
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2E0YTg1M2YtOGQyYi00NDFkLTk3NzUtYmEyNTZhYThhZDQ0XkEyXkFqcGc@._V1_UX192_.jpg"
     },
@@ -534,62 +465,10 @@
       "imdb": {
         "id": "tt35495035",
         "nota": 7,
-        "votos": 2396,
+        "votos": 2461,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BODJiNzA2MjAtYmJkYi00M2M3LWJlYTctYTc0ZWQ1ZDIxOTdiXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Godzilla Minus Zero",
-      "original": "Godzilla Minus Zero",
-      "slug": "godzilla-minus-zero",
-      "generos": [
-        "Acción",
-        "Aventura",
-        "Drama"
-      ],
-      "duracion": 135,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Molinos · Viva Envigado",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10"
-          ],
-          "funciones": [
-            "2026-11-10 15:10",
-            "2026-11-10 17:45",
-            "2026-11-10 21:00",
-            "2026-11-10 22:00"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/godzilla-minus-zero"
-        }
-      ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt34384661",
-        "nota": 7.9,
-        "votos": 29072
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "KMKZ: Salvaje, Libre y Valiente",
@@ -679,17 +558,17 @@
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Molinos · Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
+          "sede": "Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
           ],
           "url": "https://www.cinecolombia.com/peliculas/the-hunger-games-sunrise-on-the-reaping"
         },
@@ -752,8 +631,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
         "id": "tt32558705",
-        "nota": 7.6,
-        "votos": 748
+        "nota": 7.5,
+        "votos": 32608
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_UX192_.jpg"
     },
@@ -852,59 +731,9 @@
       "imdb": {
         "id": "tt29002950",
         "nota": 7.2,
-        "votos": 6189
+        "votos": 6229
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZGQ2ODE0M2QtODUzMS00OGIyLTlmZWItZGMwM2E2MDg5YWUxXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Sensatez y Sentimiento",
-      "original": "Sense and Sensibility",
-      "slug": "sense-and-sensibility",
-      "generos": [
-        "Drama",
-        "Romance"
-      ],
-      "duracion": 132,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Vizcaya",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-25"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/sense-and-sensibility"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-14",
-            "2026-11-15"
-          ],
-          "funciones": [
-            "2026-11-14 14:00",
-            "2026-11-15 16:00"
-          ],
-          "url": "https://www.elmamm.org/producto/sensatez-y-sentimiento/"
-        }
-      ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BNzNmM2E0OWItZWU2MC00M2I3LWEyZTQtYWIyYmZhOGEyOTY1XkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt13609648",
-        "nota": 7.2,
-        "votos": 12824
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNzNmM2E0OWItZWU2MC00M2I3LWEyZTQtYWIyYmZhOGEyOTY1XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Tierra de mi padre",
@@ -949,63 +778,11 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
         "id": "tt37304295",
-        "nota": 7.3,
-        "votos": 5021,
+        "nota": 7.4,
+        "votos": 5380,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Verity",
-      "original": "Verity",
-      "slug": "verity",
-      "generos": [
-        "Suspenso"
-      ],
-      "duracion": 114,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Oviedo",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/verity"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 17:55",
-            "2026-11-10 21:10",
-            "2026-11-11 17:55",
-            "2026-11-11 21:10"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/verity"
-        }
-      ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BZmE0OWRiNzktY2MwMy00YzQ5LWFkMzctNjI1ZWQ1NTRiZGM3XkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt32261958",
-        "nota": 6,
-        "votos": 39304
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZmE0OWRiNzktY2MwMy00YzQ5LWFkMzctNjI1ZWQ1NTRiZGM3XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "A Cualquier Precio",
@@ -1073,7 +850,7 @@
       "imdb": {
         "id": "tt0094625",
         "nota": 8,
-        "votos": 234217
+        "votos": 234437
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNzlhZGRmZGEtM2ZjNC00MWRmLTk0MDctYzU1NzAzODIxYzEyXkEyXkFqcGc@._V1_UX192_.jpg"
     },
@@ -1103,8 +880,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMjQ0YjAzZGEtYjgyOC00ZTdhLWE1YTQtZWZhOGRjZjk4N2ZiXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
         "id": "tt34998116",
-        "nota": 6,
-        "votos": 234
+        "nota": 5.9,
+        "votos": 243
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMjQ0YjAzZGEtYjgyOC00ZTdhLWE1YTQtZWZhOGRjZjk4N2ZiXkEyXkFqcGc@._V1_UX192_.jpg"
     },
@@ -1133,7 +910,7 @@
       "imdb": {
         "id": "tt0103759",
         "nota": 7,
-        "votos": 53749
+        "votos": 53782
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMzVhMGI1OWUtMTEwNy00MWMyLTgwZjgtMTBjYTk1YmExMDNlXkEyXkFqcGc@._V1_UX192_.jpg"
     },
@@ -1160,85 +937,76 @@
       ]
     },
     {
-      "titulo": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE",
-      "original": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE",
-      "slug": "bts-world-tour-arirang-in-kaohsiung-live",
-      "generos": [
-        "Concierto"
-      ],
-      "duracion": 195,
-      "alternativo": true,
+      "titulo": "Clayface",
+      "original": "Clayface",
+      "slug": "clayface",
       "donde": [
         {
-          "cadena": "Cine Colombia",
-          "sede": "Molinos · Viva Envigado",
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-21"
+            "2026-11-10",
+            "2026-11-11"
           ],
-          "url": "https://www.cinecolombia.com/peliculas/bts-world-tour-arirang-in-kaohsiung-live"
+          "funciones": [
+            "2026-11-10 19:10",
+            "2026-11-10 22:15",
+            "2026-11-11 19:10",
+            "2026-11-11 22:15"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/clayface"
         }
-      ]
+      ],
+      "generos": [
+        "Terror"
+      ],
+      "duracion": 110,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt34890576",
+        "nota": 7.5,
+        "votos": 56064
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Buscando un cielo para Rambo",
-      "original": "Seeking Haven for Mr. Rambo",
-      "slug": "seeking-haven-for-mr-rambo",
+      "titulo": "Cómo limpiar una casa en 10 pasos fáciles",
+      "original": "Cómo limpiar una casa en 10 pasos fáciles",
+      "slug": "como-limpiar-una-casa-en-10-pasos-faciles",
       "generos": [
-        "Drama"
+        "Documental"
       ],
-      "duracion": 100,
+      "duracion": 80,
       "alternativo": false,
       "donde": [
         {
           "cadena": "Cine Colombia",
           "sede": "Vizcaya",
-          "idioma": "Subtitulada",
+          "idioma": "Español (original)",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
           ],
-          "url": "https://www.cinecolombia.com/peliculas/seeking-haven-for-mr-rambo"
+          "url": "https://www.cinecolombia.com/peliculas/como-limpiar-una-casa-en-10-pasos-faciles"
         }
       ],
       "imdb": {
-        "id": "tt33030125",
-        "nota": 7.9,
-        "votos": 2168
+        "id": "tt38502620",
+        "nota": 7.7,
+        "votos": 19,
+        "dudoso": true
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNmIzNWZjNTUtMDAxZi00ZmVkLWE4YmMtNjExMzZkZTBmODg1XkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNmIzNWZjNTUtMDAxZi00ZmVkLWE4YmMtNjExMzZkZTBmODg1XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Carmen",
-      "original": "Carmen",
-      "slug": "carmen",
-      "generos": [
-        "Ópera"
-      ],
-      "duracion": 180,
-      "alternativo": true,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Santafe Medellin · Viva Envigado",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-21"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/carmen"
-        }
-      ],
-      "poster_imdb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Prudent-Louis_Leray_-_Poster_for_the_premi%C3%A8re_of_Georges_Bizet%27s_Carmen.jpg/330px-Prudent-Louis_Leray_-_Poster_for_the_premi%C3%A8re_of_Georges_Bizet%27s_Carmen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Prudent-Louis_Leray_-_Poster_for_the_premi%C3%A8re_of_Georges_Bizet%27s_Carmen.jpg/330px-Prudent-Louis_Leray_-_Poster_for_the_premi%C3%A8re_of_Georges_Bizet%27s_Carmen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOGYwMDk3MjgtMTgzYi00ZTIyLWEyNjUtOWRhYjM0ZjBjNTkyXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGYwMDk3MjgtMTgzYi00ZTIyLWEyNjUtOWRhYjM0ZjBjNTkyXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Donde comienza el río",
@@ -1264,8 +1032,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMDY3MzVjODYtZmE1NS00NzdiLTg4ODgtNThjODI0NTllZGFhXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
         "id": "tt15461438",
-        "nota": 7.7,
-        "votos": 25,
+        "nota": 7.6,
+        "votos": 27,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMDY3MzVjODYtZmE1NS00NzdiLTg4ODgtNThjODI0NTllZGFhXkEyXkFqcGc@._V1_UX192_.jpg"
@@ -1282,17 +1050,17 @@
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Viva Envigado · Vizcaya",
+          "sede": "Molinos · Viva Envigado",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
           ],
           "url": "https://www.cinecolombia.com/peliculas/ebenezer"
         }
@@ -1300,10 +1068,38 @@
       "imdb": {
         "id": "tt38773219",
         "nota": 7.2,
-        "votos": 9570
+        "votos": 14945
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_UX192_.jpg",
       "poster": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "El Bulo",
+      "original": "El Bulo",
+      "slug": "el-bulo",
+      "generos": [
+        "Suspenso"
+      ],
+      "duracion": 89,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Viva Envigado",
+          "idioma": "Español (original)",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/el-bulo"
+        }
+      ]
     },
     {
       "titulo": "El cielo dividido",
@@ -1410,32 +1206,39 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNDEyYjRiYmQtZGNjZS00ZWEwLTg5NDUtMTczMTJlYWVmNzFlXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Gringolandia No Es Como La Pintan",
-      "original": "Gringolandia No Es Como La Pintan",
-      "slug": "gringolandia-no-es-como-la-pintan",
-      "generos": [
-        "Comedia"
-      ],
-      "duracion": 90,
-      "alternativo": false,
+      "titulo": "Godzilla Minus Zero",
+      "original": "Godzilla Minus Zero",
+      "slug": "godzilla-minus-zero",
       "donde": [
         {
-          "cadena": "Cine Colombia",
-          "sede": "Unicentro Medellin · Viva Envigado",
-          "idioma": "Español (original)",
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
+            "2026-11-10"
           ],
-          "url": "https://www.cinecolombia.com/peliculas/gringolandia-no-es-como-la-pintan"
+          "funciones": [
+            "2026-11-10 15:10",
+            "2026-11-10 17:45",
+            "2026-11-10 21:00",
+            "2026-11-10 22:00"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/godzilla-minus-zero"
         }
-      ]
+      ],
+      "generos": [
+        "Acción"
+      ],
+      "duracion": 135,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt34384661",
+        "nota": 7.8,
+        "votos": 32987
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "James McNeill Whistler",
@@ -1544,6 +1347,38 @@
       "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/La-bayadere-kingdom-of-the-shades-1900.jpg/330px-La-bayadere-kingdom-of-the-shades-1900.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "titulo": "La Caja del Demonio",
+      "original": "Lockbox",
+      "slug": "lockbox",
+      "generos": [
+        "Suspenso",
+        "Drama"
+      ],
+      "duracion": 105,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Molinos",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-26",
+            "2026-11-30",
+            "2026-12-02"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/lockbox"
+        }
+      ],
+      "imdb": {
+        "id": "tt37369064",
+        "nota": 4.8,
+        "votos": 1289
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTM1NDJkODAtMjE1NC00M2RlLWI1YjgtNDEyZDU2MTg4NDUxXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTM1NDJkODAtMjE1NC00M2RlLWI1YjgtNDEyZDU2MTg4NDUxXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
       "titulo": "La Fanciulla del West",
       "original": "La Fanciulla del West",
       "slug": "la-fanciulla-del-west",
@@ -1590,6 +1425,104 @@
       ],
       "poster_imdb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mozart_magic_flute.jpg/330px-Mozart_magic_flute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mozart_magic_flute.jpg/330px-Mozart_magic_flute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "titulo": "La Gallina Hen",
+      "original": "Hen",
+      "slug": "hen",
+      "generos": [
+        "Drama"
+      ],
+      "duracion": 96,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Viva Envigado · Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/hen"
+        }
+      ],
+      "imdb": {
+        "id": "tt29283995",
+        "nota": 6.9,
+        "votos": 2186
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMTFhOWExMzAtYWEzNi00MWM3LTk5NmItNDI4MGNjMDA4ZTRhXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTFhOWExMzAtYWEzNi00MWM3LTk5NmItNDI4MGNjMDA4ZTRhXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "La Nueva Focker",
+      "original": "Focker-in-Law",
+      "slug": "focker-in-law",
+      "generos": [
+        "Comedia"
+      ],
+      "duracion": 105,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Molinos · Oviedo · Unicentro Medellin · Viva Envigado · Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/focker-in-law"
+        }
+      ]
+    },
+    {
+      "titulo": "La Perra",
+      "original": "La Perra",
+      "slug": "la-perra",
+      "generos": [
+        "Drama"
+      ],
+      "duracion": 112,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Viva Envigado · Vizcaya",
+          "idioma": "Español (original)",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/la-perra"
+        }
+      ],
+      "imdb": {
+        "id": "tt38468551",
+        "nota": 5.5,
+        "votos": 92
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYjc0MzRiMGEtZWY4Yy00NTUxLThlZTEtMWFmNDRlM2UxYWUwXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjc0MzRiMGEtZWY4Yy00NTUxLThlZTEtMWFmNDRlM2UxYWUwXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "La sinfonía de los bichos raros",
@@ -1750,7 +1683,7 @@
       "imdb": {
         "id": "tt0422720",
         "nota": 6.5,
-        "votos": 134740,
+        "votos": 134898,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMmE4NzQzNGItNTY4My00ZTBhLTk2ZjItZDJkMjRlYTE2MGRiXkEyXkFqcGc@._V1_UX192_.jpg"
@@ -1771,13 +1704,13 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
           ],
           "url": "https://www.cinecolombia.com/peliculas/minotaur"
         }
@@ -1785,10 +1718,32 @@
       "imdb": {
         "id": "tt37118301",
         "nota": 7.6,
-        "votos": 2401
+        "votos": 2876
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMjRjMjUwM2QtMzk1OC00MGU4LTlmZTEtNTJjYWIzNDFlMDZhXkEyXkFqcGc@._V1_UX192_.jpg",
       "poster": "https://m.media-amazon.com/images/M/MV5BMjRjMjUwM2QtMzk1OC00MGU4LTlmZTEtNTJjYWIzNDFlMDZhXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "NMIXX 1ST WORLD TOUR EPISODE 1: ZERO FRONTIER",
+      "original": "NMIXX 1ST WORLD TOUR EPISODE 1: ZERO FRONTIER",
+      "slug": "nmixx-1st-world-tour-episode-1-zero-frontier",
+      "generos": [
+        "Concierto"
+      ],
+      "duracion": 210,
+      "alternativo": true,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Viva Envigado",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-29"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/nmixx-1st-world-tour-episode-1-zero-frontier"
+        }
+      ]
     },
     {
       "titulo": "Notre-Dame de Paris",
@@ -1814,41 +1769,42 @@
       ]
     },
     {
-      "titulo": "Pacífico",
-      "original": "Pacífico",
-      "slug": "pacifico",
+      "titulo": "Ramayana",
+      "original": "Ramayana: Rise of a Legend",
+      "slug": "ramayana-rise-of-a-legend",
       "generos": [
+        "Acción",
         "Aventura",
         "Drama"
       ],
-      "duracion": 95,
+      "duracion": 168,
       "alternativo": false,
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Santafe Medellin",
-          "idioma": "Español (original)",
+          "sede": "Viva Envigado",
+          "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
           ],
-          "url": "https://www.cinecolombia.com/peliculas/pacifico"
+          "url": "https://www.cinecolombia.com/peliculas/ramayana-rise-of-a-legend"
         }
       ],
       "imdb": {
-        "id": "tt4634974",
-        "nota": 5.5,
-        "votos": 64,
+        "id": "tt27988879",
+        "nota": 8.2,
+        "votos": 45102,
         "dudoso": true
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZGI4NWM2YWQtZjJkZi00NDdmLWJjZTEtMzJiMWVlNTQ0OGE4XkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI4NWM2YWQtZjJkZi00NDdmLWJjZTEtMzJiMWVlNTQ0OGE4XkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYWE4NWVmZjItN2Y0ZC00YmMzLThhNWEtM2VkZjA3MmFlNjdmXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWE4NWVmZjItN2Y0ZC00YmMzLThhNWEtM2VkZjA3MmFlNjdmXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Rammstein",
@@ -1936,46 +1892,9 @@
       "imdb": {
         "id": "tt0075148",
         "nota": 8.1,
-        "votos": 708458
+        "votos": 709668
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZDEyY2M2MGMtYjg5OC00ZWFjLWFkZDQtNmQzZTdiYmYzZTBkXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Sacrificio: Los Elegidos",
-      "original": "Sacrifice",
-      "slug": "sacrifice",
-      "generos": [
-        "Acción",
-        "Aventura",
-        "Comedia"
-      ],
-      "duracion": 103,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Oviedo",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/sacrifice"
-        }
-      ],
-      "imdb": {
-        "id": "tt32268992",
-        "nota": 5,
-        "votos": 7525
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2FmMzhmNzQtMmVlNS00OGM1LTlhMzYtNmI2MDA0NjU3YWQ3XkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BY2FmMzhmNzQtMmVlNS00OGM1LTlhMzYtNmI2MDA0NjU3YWQ3XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Samson et Dalila",
@@ -2026,10 +1945,64 @@
       "imdb": {
         "id": "tt41742035",
         "nota": 6.7,
-        "votos": 84,
+        "votos": 86,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTZjNjE1ODMtNWM5OC00OWU0LWI1NTctYTAxN2I5YWYyMDBmXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Sensatez y sentimiento",
+      "original": "Sensatez y sentimiento",
+      "slug": "sensatez-y-sentimiento",
+      "donde": [
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-14",
+            "2026-11-15"
+          ],
+          "funciones": [
+            "2026-11-14 14:00",
+            "2026-11-15 16:00"
+          ],
+          "url": "https://www.elmamm.org/producto/sensatez-y-sentimiento/"
+        }
+      ],
+      "duracion": 132,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzNmM2E0OWItZWU2MC00M2I3LWEyZTQtYWIyYmZhOGEyOTY1XkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt13609648",
+        "nota": 7.2,
+        "votos": 13664,
+        "dudoso": true
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNzNmM2E0OWItZWU2MC00M2I3LWEyZTQtYWIyYmZhOGEyOTY1XkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Silent Night",
+      "original": "Silent Night",
+      "slug": "silent-night",
+      "generos": [
+        "Ópera"
+      ],
+      "duracion": 180,
+      "alternativo": true,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Santafe Medellin · Viva Envigado",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-03-20"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/silent-night"
+        }
+      ]
     },
     {
       "titulo": "Todos Eran Mis Hijos",
@@ -2056,6 +2029,42 @@
       ],
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2M5NzM3NWEtMDgyOC00ODQyLWI5MTctZGRiNWRmNjRmNjk4XkEyXkFqcGc@._V1_UX192_.jpg",
       "poster": "https://m.media-amazon.com/images/M/MV5BY2M5NzM3NWEtMDgyOC00ODQyLWI5MTctZGRiNWRmNjRmNjk4XkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Verity",
+      "original": "Verity",
+      "slug": "verity",
+      "donde": [
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-11-10",
+            "2026-11-11"
+          ],
+          "funciones": [
+            "2026-11-10 17:55",
+            "2026-11-10 21:10",
+            "2026-11-11 17:55",
+            "2026-11-11 21:10"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/verity"
+        }
+      ],
+      "generos": [
+        "Drama"
+      ],
+      "duracion": 120,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmE0OWRiNzktY2MwMy00YzQ5LWFkMzctNjI1ZWQ1NTRiZGM3XkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt32261958",
+        "nota": 6,
+        "votos": 41400
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZmE0OWRiNzktY2MwMy00YzQ5LWFkMzctNjI1ZWQ1NTRiZGM3XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Wild Horse Nine",
@@ -2086,7 +2095,7 @@
       "imdb": {
         "id": "tt15799564",
         "nota": 8.1,
-        "votos": 21986
+        "votos": 27930
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg"
     },
@@ -2102,25 +2111,25 @@
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Oviedo · Viva Envigado · Vizcaya",
+          "sede": "Oviedo",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02"
           ],
           "url": "https://www.cinecolombia.com/peliculas/i-play-rocky"
         }
       ],
       "imdb": {
         "id": "tt11995650",
-        "nota": 8.1,
-        "votos": 5468
+        "nota": 8.2,
+        "votos": 11545
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMTY0MWFkODAtNDdhNS00MzIwLThhMjItMzczMDQ3OWUxMGI0XkEyXkFqcGc@._V1_UX192_.jpg",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTY0MWFkODAtNDdhNS00MzIwLThhMjItMzczMDQ3OWUxMGI0XkEyXkFqcGc@._V1_UX192_.jpg"
@@ -2130,7 +2139,7 @@
     {
       "nombre": "Cine Colombia",
       "url": "https://www.cinecolombia.com/cartelera/medellin",
-      "estado": "Leída el 2026-11-19 desde su API, en las 6 sedes de Medellín."
+      "estado": "Leída el 2026-11-26 desde su API, en las 6 sedes de Medellín."
     },
     {
       "nombre": "Procinal (Terminal del Sur)",
@@ -2153,5 +2162,5 @@
       "estado": "Leída el 2026-11-10: 25 fichas leídas; 13 con función en los próximos 8 días."
     }
   ],
-  "imdb_leido": "2026-11-19"
+  "imdb_leido": "2026-11-26"
 }
