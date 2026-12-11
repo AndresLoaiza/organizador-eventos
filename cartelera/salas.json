@@ -1,394 +1,20 @@
 {
-  "leido": "2026-11-10",
+  "leido": "2026-12-11",
   "ventana_dias": 8,
   "cadenas": [
     {
       "nombre": "Procinal (Terminal del Sur)",
       "url": "https://www.procinal.com.co/ciudad/medellin",
-      "leida": "2026-11-10",
-      "estado": "Leída el 2026-11-10: 9 entradas leídas; 0 en idioma original.",
+      "leida": "2026-12-11",
+      "estado": "Leída el 2026-12-11: 3 entradas leídas; 0 en idioma original.",
       "peliculas": []
     },
     {
       "nombre": "Cinemark",
       "url": "https://www.cinemark.com.co/cartelera/medellin",
-      "leida": "2026-11-10",
-      "estado": "Leída el 2026-11-10: 21 películas en cartelera; 18 sedes con función en idioma original (todos los días que publica su web).",
+      "leida": "2026-12-11",
+      "estado": "Leída el 2026-12-11: 14 películas en cartelera; 12 sedes con función en idioma original (todos los días que publica su web).",
       "peliculas": [
-        {
-          "titulo": "Clayface",
-          "original": "Clayface",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Terror"
-          ],
-          "duracion": 110,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/clayface",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6abee847c67224dbb6de2a73/common/clayface-113296-1792532929767",
-          "funciones": [
-            "2026-11-10 19:10",
-            "2026-11-10 22:15",
-            "2026-11-11 19:10",
-            "2026-11-11 22:15"
-          ]
-        },
-        {
-          "titulo": "Godzilla Minus Zero",
-          "original": "Godzilla Minus Zero",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Acción"
-          ],
-          "duracion": 135,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/godzilla-minus-zero",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ac00fa0fb327e365ceab7a4/common/godzilla-minus-zero-113416-1790974517203",
-          "funciones": [
-            "2026-11-10 15:10",
-            "2026-11-10 17:45",
-            "2026-11-10 21:00",
-            "2026-11-10 22:00"
-          ]
-        },
-        {
-          "titulo": "Madre Siniestra",
-          "original": "Madre Siniestra",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Terror"
-          ],
-          "duracion": 95,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/madre-siniestra",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aa1c0a66ec86f08f0fe7354/common/madre-siniestra-112853-1793221391118",
-          "funciones": [
-            "2026-11-10 17:10",
-            "2026-11-11 17:10"
-          ]
-        },
-        {
-          "titulo": "El Corazon de la Bestia",
-          "original": "El Corazon de la Bestia",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Acción"
-          ],
-          "duracion": 100,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/el-corazon-de-la-bestia",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9595bf0e75d9870e67b412/common/el-corazon-de-la-bestia-112683-1788203374252",
-          "funciones": [
-            "2026-11-10 15:20",
-            "2026-11-10 21:50",
-            "2026-11-11 15:20",
-            "2026-11-11 21:50"
-          ]
-        },
-        {
-          "titulo": "Rocky",
-          "original": "Rocky",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Drama"
-          ],
-          "duracion": 120,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/rocky",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ad64b682ee212a36f71b0c8/common/rocky-113513-1792428994338",
-          "funciones": [
-            "2026-11-10 18:10",
-            "2026-11-11 18:10"
-          ]
-        },
-        {
-          "titulo": "Rammstein",
-          "original": "Rammstein",
-          "sede": "Cinemark Arkadia",
-          "anio": null,
-          "generos": [
-            "Musical"
-          ],
-          "duracion": 110,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/rammstein",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aac1eea27c81b4b03905238/common/rammstein-113071-1789678652326",
-          "funciones": [
-            "2026-11-10 18:40",
-            "2026-11-11 20:40"
-          ]
-        },
-        {
-          "titulo": "Verity",
-          "original": "Verity",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Drama"
-          ],
-          "duracion": 120,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/verity",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aa1dcb18c1145ee764a4255/common/verity-111111-1790775055108",
-          "funciones": [
-            "2026-11-10 17:55",
-            "2026-11-10 21:10",
-            "2026-11-11 17:55",
-            "2026-11-11 21:10"
-          ]
-        },
-        {
-          "titulo": "Wildwood",
-          "original": "Wildwood",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Animación"
-          ],
-          "duracion": 135,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/wildwood",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6acfb3ebd1a620d42024d1a5/common/wildwood-113745-1792010139629",
-          "funciones": [
-            "2026-11-10 21:40",
-            "2026-11-11 21:40"
-          ]
-        },
-        {
-          "titulo": "A Cualquier Precio",
-          "original": "A Cualquier Precio",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Acción"
-          ],
-          "duracion": 105,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/a-cualquier-precio",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ae11a3e324b4c65989b9cbe/common/a-cualquier-precio-113957-1793807236657",
-          "funciones": [
-            "2026-11-10 20:10",
-            "2026-11-11 20:10"
-          ]
-        },
-        {
-          "titulo": "Caballo Salvaje Nueve",
-          "original": "Caballo Salvaje Nueve",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Comedia"
-          ],
-          "duracion": 120,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/caballo-salvaje-nueve",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ae10c2dbb11bb36a262a457/common/caballo-salvaje-nueve-113958-1793140074115",
-          "funciones": [
-            "2026-11-10 14:50",
-            "2026-11-11 14:50"
-          ]
-        },
-        {
-          "titulo": "Avengers: Doomsday",
-          "original": "Avengers: Doomsday",
-          "sede": "Cinemark Arkadia",
-          "anio": null,
-          "generos": [
-            "Acción"
-          ],
-          "duracion": 165,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9c182170f9cf96cc2bfbda/common/avengers-doomsday-109359-1790028565901",
-          "funciones": [
-            "2026-12-16 00:20",
-            "2026-12-16 20:45",
-            "2026-12-19 20:45",
-            "2026-12-20 20:45",
-            "2026-12-21 20:45",
-            "2026-12-22 20:45",
-            "2026-12-23 20:45"
-          ]
-        },
-        {
-          "titulo": "Avengers: Doomsday",
-          "original": "Avengers: Doomsday",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Acción"
-          ],
-          "duracion": 165,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9c182170f9cf96cc2bfbda/common/avengers-doomsday-109359-1790028565901",
-          "funciones": [
-            "2026-12-16 00:05",
-            "2026-12-16 00:25",
-            "2026-12-16 00:45",
-            "2026-12-16 12:55",
-            "2026-12-16 15:15",
-            "2026-12-16 18:10",
-            "2026-12-16 18:50",
-            "2026-12-16 20:05",
-            "2026-12-16 20:45",
-            "2026-12-16 21:45",
-            "2026-12-16 22:25",
-            "2026-12-19 10:00",
-            "2026-12-19 12:55",
-            "2026-12-19 13:35",
-            "2026-12-19 15:15",
-            "2026-12-19 17:10",
-            "2026-12-19 18:10",
-            "2026-12-19 18:50",
-            "2026-12-19 20:05",
-            "2026-12-19 20:45",
-            "2026-12-19 21:45",
-            "2026-12-19 22:25",
-            "2026-12-20 10:00",
-            "2026-12-20 12:55",
-            "2026-12-20 13:35",
-            "2026-12-20 15:15",
-            "2026-12-20 17:10",
-            "2026-12-20 18:10",
-            "2026-12-20 18:50",
-            "2026-12-20 20:05",
-            "2026-12-20 20:45",
-            "2026-12-20 21:45",
-            "2026-12-20 22:25",
-            "2026-12-21 10:00",
-            "2026-12-21 12:55",
-            "2026-12-21 13:35",
-            "2026-12-21 15:15",
-            "2026-12-21 17:10",
-            "2026-12-21 18:10",
-            "2026-12-21 18:50",
-            "2026-12-21 20:05",
-            "2026-12-21 20:45",
-            "2026-12-21 21:45",
-            "2026-12-21 22:25",
-            "2026-12-22 10:00",
-            "2026-12-22 12:55",
-            "2026-12-22 13:35",
-            "2026-12-22 15:15",
-            "2026-12-22 17:10",
-            "2026-12-22 18:10",
-            "2026-12-22 18:50",
-            "2026-12-22 20:05",
-            "2026-12-22 20:45",
-            "2026-12-22 21:45",
-            "2026-12-22 22:25",
-            "2026-12-23 10:00",
-            "2026-12-23 12:55",
-            "2026-12-23 13:35",
-            "2026-12-23 15:15",
-            "2026-12-23 17:10",
-            "2026-12-23 18:10",
-            "2026-12-23 18:50",
-            "2026-12-23 20:05",
-            "2026-12-23 20:45",
-            "2026-12-23 21:45",
-            "2026-12-23 22:25",
-            "2026-12-25 18:10",
-            "2026-12-25 21:45",
-            "2026-12-26 18:10",
-            "2026-12-26 21:45",
-            "2026-12-27 18:10",
-            "2026-12-27 21:45",
-            "2026-12-28 18:10",
-            "2026-12-28 21:45",
-            "2026-12-29 18:10",
-            "2026-12-29 21:45",
-            "2026-12-30 18:10",
-            "2026-12-30 21:45"
-          ]
-        },
-        {
-          "titulo": "Duna Parte 3",
-          "original": "Duna Parte 3",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Ciencia ficción"
-          ],
-          "duracion": 165,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931",
-          "funciones": [
-            "2026-12-18 10:40",
-            "2026-12-18 14:15",
-            "2026-12-18 14:55",
-            "2026-12-18 17:50",
-            "2026-12-18 21:25",
-            "2026-12-18 22:05",
-            "2026-12-19 10:40",
-            "2026-12-19 14:15",
-            "2026-12-19 14:55",
-            "2026-12-19 17:50",
-            "2026-12-19 21:25",
-            "2026-12-19 22:05",
-            "2026-12-20 10:40",
-            "2026-12-20 14:15",
-            "2026-12-20 14:55",
-            "2026-12-20 17:50",
-            "2026-12-20 21:25",
-            "2026-12-20 22:05",
-            "2026-12-21 10:40",
-            "2026-12-21 14:15",
-            "2026-12-21 14:55",
-            "2026-12-21 17:50",
-            "2026-12-21 21:25",
-            "2026-12-21 22:05",
-            "2026-12-22 10:40",
-            "2026-12-22 14:15",
-            "2026-12-22 14:55",
-            "2026-12-22 17:50",
-            "2026-12-22 21:25",
-            "2026-12-22 22:05",
-            "2026-12-23 10:40",
-            "2026-12-23 14:15",
-            "2026-12-23 14:55",
-            "2026-12-23 17:50",
-            "2026-12-23 21:25",
-            "2026-12-23 22:05"
-          ]
-        },
-        {
-          "titulo": "Duna Parte 3",
-          "original": "Duna Parte 3",
-          "sede": "Cinemark Arkadia",
-          "anio": null,
-          "generos": [
-            "Ciencia ficción"
-          ],
-          "duracion": 165,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931",
-          "funciones": [
-            "2026-12-21 22:15"
-          ]
-        },
         {
           "titulo": "Juegos del hambre: Amanecer",
           "original": "Juegos del hambre: Amanecer",
@@ -403,110 +29,264 @@
           "url": "https://www.cinemark.com.co/cartelera/medellin/juegos-del-hambre-amanecer",
           "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ace6268a1f5b47c5a23125c/common/juegos-del-hambre-amanecer-113722-1791995530790",
           "funciones": [
-            "2026-11-18 14:30",
-            "2026-11-18 17:20",
-            "2026-11-18 18:00",
-            "2026-11-18 20:50",
-            "2026-11-18 21:30",
-            "2026-11-19 14:30",
-            "2026-11-19 17:20",
-            "2026-11-19 18:00",
-            "2026-11-19 20:50",
-            "2026-11-19 21:30",
-            "2026-11-21 11:00",
-            "2026-11-21 14:30",
-            "2026-11-21 17:00",
-            "2026-11-21 18:00",
-            "2026-11-21 20:30",
-            "2026-11-21 21:30",
-            "2026-11-22 11:00",
-            "2026-11-22 14:30",
-            "2026-11-22 17:00",
-            "2026-11-22 18:00",
-            "2026-11-22 20:30",
-            "2026-11-22 21:30",
-            "2026-11-23 14:30",
-            "2026-11-23 17:20",
-            "2026-11-23 18:00",
-            "2026-11-23 20:50",
-            "2026-11-23 21:30",
-            "2026-11-24 14:30",
-            "2026-11-24 17:20",
-            "2026-11-24 18:00",
-            "2026-11-24 20:50",
-            "2026-11-24 21:30",
-            "2026-11-25 14:30",
-            "2026-11-25 17:20",
-            "2026-11-25 18:00",
-            "2026-11-25 20:50",
-            "2026-11-25 21:30"
+            "2026-12-11 13:50",
+            "2026-12-11 18:00",
+            "2026-12-11 21:50",
+            "2026-12-12 11:30",
+            "2026-12-12 16:00",
+            "2026-12-12 19:50",
+            "2026-12-13 11:30",
+            "2026-12-13 16:00",
+            "2026-12-13 19:50",
+            "2026-12-14 13:50",
+            "2026-12-14 18:00",
+            "2026-12-14 21:50",
+            "2026-12-15 20:00"
           ]
         },
         {
-          "titulo": "Akira",
-          "original": "Akira",
+          "titulo": "La nueva focker",
+          "original": "La nueva focker",
           "sede": "Cinemark El Tesoro",
           "anio": null,
           "generos": [
-            "Animación"
+            "Comedia"
           ],
-          "duracion": 125,
+          "duracion": 105,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/akira-re",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6adb86dd5a746be3728b16f7/common/akira-re-113434-1792790105568",
+          "url": "https://www.cinemark.com.co/cartelera/medellin/la-nueva-focker",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aeb5fdd1a61c44d8337457d/common/la-nueva-focker-114033-1793822046482",
           "funciones": [
-            "2026-11-12 18:20",
-            "2026-11-13 18:20",
-            "2026-11-14 18:20",
-            "2026-11-15 18:20",
-            "2026-11-16 18:20",
-            "2026-11-17 18:20"
+            "2026-12-11 14:30",
+            "2026-12-11 20:10",
+            "2026-12-12 15:40",
+            "2026-12-12 20:40",
+            "2026-12-13 15:40",
+            "2026-12-13 20:40",
+            "2026-12-14 14:30",
+            "2026-12-14 20:10",
+            "2026-12-15 14:50",
+            "2026-12-15 21:20"
           ]
         },
         {
-          "titulo": "Rápido y Furioso",
-          "original": "Rápido y Furioso",
+          "titulo": "La nueva focker",
+          "original": "La nueva focker",
+          "sede": "Cinemark Arkadia",
+          "anio": null,
+          "generos": [
+            "Comedia"
+          ],
+          "duracion": 105,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.cinemark.com.co/cartelera/medellin/la-nueva-focker",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aeb5fdd1a61c44d8337457d/common/la-nueva-focker-114033-1793822046482",
+          "funciones": [
+            "2026-12-14 21:00"
+          ]
+        },
+        {
+          "titulo": "Spider-Man Nuevo Día Ex",
+          "original": "Spider-Man Nuevo Día Ex",
           "sede": "Cinemark El Tesoro",
           "anio": null,
           "generos": [
             "Acción"
           ],
-          "duracion": 110,
+          "duracion": 150,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/rapido-y-furioso-re",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6adf8263e2e35737929f5159/common/rapido-y-furioso-re-113897-1793110705358",
+          "url": "https://www.cinemark.com.co/cartelera/medellin/spider-man-nuevo-dia-ex",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b101c29f2a228ddab94c234/common/spider-man-nuevo-dia-ex-114356-1796220253100",
           "funciones": [
-            "2026-11-12 18:40",
-            "2026-11-12 22:10",
-            "2026-11-13 18:40",
-            "2026-11-13 22:10",
-            "2026-11-14 18:40",
-            "2026-11-14 22:10",
-            "2026-11-15 18:40",
-            "2026-11-15 22:10",
-            "2026-11-16 18:40",
-            "2026-11-16 22:10",
-            "2026-11-17 18:40",
-            "2026-11-17 22:10"
+            "2026-12-11 19:30",
+            "2026-12-12 16:20",
+            "2026-12-12 20:00",
+            "2026-12-13 16:20",
+            "2026-12-13 20:00",
+            "2026-12-14 19:30",
+            "2026-12-15 16:50",
+            "2026-12-15 20:40"
           ]
         },
         {
-          "titulo": "Rápido y Furioso",
-          "original": "Rápido y Furioso",
+          "titulo": "Noche Sin Paz 2",
+          "original": "Noche Sin Paz 2",
+          "sede": "Cinemark Arkadia",
+          "anio": null,
+          "generos": [
+            "Comedia"
+          ],
+          "duracion": 110,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.cinemark.com.co/cartelera/medellin/noche-sin-paz-2",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6af4c110f414359188d63853/common/noche-sin-paz-2-114034-1796315187121",
+          "funciones": [
+            "2026-12-12 21:10",
+            "2026-12-13 21:10",
+            "2026-12-15 21:40"
+          ]
+        },
+        {
+          "titulo": "El Angel Guardian",
+          "original": "El Angel Guardian",
+          "sede": "Cinemark El Tesoro",
+          "anio": null,
+          "generos": [
+            "Acción"
+          ],
+          "duracion": 90,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.cinemark.com.co/cartelera/medellin/el-angel-guardian",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b087272b8d72ea3fb12dbfb/common/el-angel-guardian-113512-1795716181048",
+          "funciones": [
+            "2026-12-11 15:00",
+            "2026-12-11 21:10",
+            "2026-12-12 15:20",
+            "2026-12-12 21:00",
+            "2026-12-13 15:20",
+            "2026-12-13 21:00",
+            "2026-12-14 15:00",
+            "2026-12-14 21:10",
+            "2026-12-15 14:40",
+            "2026-12-15 20:10"
+          ]
+        },
+        {
+          "titulo": "Realmente Amor",
+          "original": "Realmente Amor",
+          "sede": "Cinemark Arkadia",
+          "anio": null,
+          "generos": [
+            "Comedia"
+          ],
+          "duracion": 135,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.cinemark.com.co/cartelera/medellin/realmente-amor-re",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b07674276a3982572bf033d/common/realmente-amor-re-114438-1795716143224",
+          "funciones": [
+            "2026-12-11 20:00",
+            "2026-12-12 22:00",
+            "2026-12-13 22:00",
+            "2026-12-14 20:00",
+            "2026-12-15 21:50"
+          ]
+        },
+        {
+          "titulo": "Realmente Amor",
+          "original": "Realmente Amor",
+          "sede": "Cinemark El Tesoro",
+          "anio": null,
+          "generos": [
+            "Comedia"
+          ],
+          "duracion": 135,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.cinemark.com.co/cartelera/medellin/realmente-amor-re",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b07674276a3982572bf033d/common/realmente-amor-re-114438-1795716143224",
+          "funciones": [
+            "2026-12-11 20:30",
+            "2026-12-12 21:20",
+            "2026-12-13 21:20",
+            "2026-12-14 20:30",
+            "2026-12-15 21:00"
+          ]
+        },
+        {
+          "titulo": "Avengers: Doomsday",
+          "original": "Avengers: Doomsday",
           "sede": "Cinemark Arkadia",
           "anio": null,
           "generos": [
             "Acción"
           ],
-          "duracion": 110,
+          "duracion": 150,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/rapido-y-furioso-re",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6adf8263e2e35737929f5159/common/rapido-y-furioso-re-113897-1793110705358",
+          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9c182170f9cf96cc2bfbda/common/avengers-doomsday-109359-1790028565901",
           "funciones": [
-            "2026-11-16 20:10"
+            "2026-12-16 00:20",
+            "2026-12-16 20:45"
+          ]
+        },
+        {
+          "titulo": "Avengers: Doomsday",
+          "original": "Avengers: Doomsday",
+          "sede": "Cinemark El Tesoro",
+          "anio": null,
+          "generos": [
+            "Acción"
+          ],
+          "duracion": 150,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9c182170f9cf96cc2bfbda/common/avengers-doomsday-109359-1790028565901",
+          "funciones": [
+            "2026-12-16 00:05",
+            "2026-12-16 00:25",
+            "2026-12-16 00:45",
+            "2026-12-16 01:05",
+            "2026-12-16 11:20",
+            "2026-12-16 12:10",
+            "2026-12-16 12:55",
+            "2026-12-16 15:00",
+            "2026-12-16 15:15",
+            "2026-12-16 15:30",
+            "2026-12-16 18:10",
+            "2026-12-16 18:50",
+            "2026-12-16 19:15",
+            "2026-12-16 19:25",
+            "2026-12-16 20:05",
+            "2026-12-16 20:45",
+            "2026-12-16 21:45",
+            "2026-12-16 22:25"
+          ]
+        },
+        {
+          "titulo": "Duna Parte 3",
+          "original": "Duna Parte 3",
+          "sede": "Cinemark El Tesoro",
+          "anio": null,
+          "generos": [
+            "Ciencia ficción"
+          ],
+          "duracion": 150,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931",
+          "funciones": [
+            "2026-12-18 10:40",
+            "2026-12-18 14:15",
+            "2026-12-18 14:55",
+            "2026-12-18 17:50",
+            "2026-12-18 21:25",
+            "2026-12-18 22:05"
+          ]
+        },
+        {
+          "titulo": "Duna Parte 3",
+          "original": "Duna Parte 3",
+          "sede": "Cinemark Arkadia",
+          "anio": null,
+          "generos": [
+            "Ciencia ficción"
+          ],
+          "duracion": 150,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3",
+          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931",
+          "funciones": [
+            "2026-12-21 22:15"
           ]
         }
       ]
@@ -514,23 +294,54 @@
     {
       "nombre": "Colombo Americano",
       "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-      "leida": "2026-11-10",
-      "estado": "Leída el 2026-11-10: 13 películas con función en los próximos 8 días.",
+      "leida": "2026-12-11",
+      "estado": "Leída el 2026-12-11: 7 películas con función en los próximos 8 días.",
       "peliculas": [
         {
-          "titulo": "Resurrection",
-          "original": "Resurrection",
+          "titulo": "Minotauro",
+          "original": "Minotauro",
           "sede": "Colombo Americano, sala 1",
-          "anio": 2025,
+          "anio": 2026,
           "generos": [],
-          "duracion": 160,
+          "duracion": 140,
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/resurrection-685227398-large-1.jpg",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Poster_Minotauro_PaginaWeb-1.webp",
           "funciones": [
-            "2026-11-10 14:00",
-            "2026-11-12 19:00"
+            "2026-12-11 14:00",
+            "2026-12-12 16:30"
+          ]
+        },
+        {
+          "titulo": "Josephine",
+          "original": "Josephine",
+          "sede": "Colombo Americano, sala 1",
+          "anio": 2026,
+          "generos": [],
+          "duracion": 121,
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Josephine_Poster_35x50-scaled.jpg",
+          "funciones": [
+            "2026-12-11 16:45",
+            "2026-12-12 19:00"
+          ]
+        },
+        {
+          "titulo": "La perra",
+          "original": "La perra",
+          "sede": "Colombo Americano, sala 1",
+          "anio": 2026,
+          "generos": [],
+          "duracion": 112,
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/LaPerraPosterColombialowres-scaled.jpg",
+          "funciones": [
+            "2026-12-11 19:00"
           ]
         },
         {
@@ -543,76 +354,39 @@
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_-scaled.jpg",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_-1-scaled.jpg",
           "funciones": [
-            "2026-11-10 17:00",
-            "2026-11-15 14:00"
+            "2026-12-12 14:00"
           ]
         },
         {
-          "titulo": "Tierra de mi padre",
-          "original": "Tierra de mi padre",
+          "titulo": "Las pesadillas del siervo",
+          "original": "Las pesadillas del siervo",
           "sede": "Colombo Americano, sala 1",
           "anio": 2026,
           "generos": [],
-          "duracion": 82,
+          "duracion": 70,
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/FATHERLAND_ALT-ART_DIGI_2700x4000px_ES-LAT_OS_CINEPLEX_Cines-Ya-scaled.jpg",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/POSTER-lpds-14-10-26-scaled.jpg",
           "funciones": [
-            "2026-11-10 19:15",
-            "2026-11-11 14:30",
-            "2026-11-13 16:30"
+            "2026-12-13 14:30"
           ]
         },
         {
-          "titulo": "Digger",
-          "original": "Digger",
+          "titulo": "La gallina Hen",
+          "original": "La gallina Hen",
           "sede": "Colombo Americano, sala 1",
-          "anio": 2026,
+          "anio": 2025,
           "generos": [],
-          "duracion": 128,
+          "duracion": 96,
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/digger-pelicula-tom-cruise-de-que-trata-1-811x1024-1.jpg",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/kota-574329089-large.jpg",
           "funciones": [
-            "2026-11-11 16:30",
-            "2026-11-12 14:00"
-          ]
-        },
-        {
-          "titulo": "KMKZ: Salvaje, Libre y Valiente",
-          "original": "KMKZ: Salvaje, Libre y Valiente",
-          "sede": "Colombo Americano, sala 1",
-          "anio": 2026,
-          "generos": [],
-          "duracion": 87,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/POSTER-2026-CON-laureles-ganadoreslow.jpg",
-          "funciones": [
-            "2026-11-11 19:00",
-            "2026-11-13 18:00"
-          ]
-        },
-        {
-          "titulo": "El gran falsificador",
-          "original": "El gran falsificador",
-          "sede": "Colombo Americano, sala 1",
-          "anio": 2026,
-          "generos": [],
-          "duracion": 128,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/ElGranFalsificador_Poster_35x50-1-scaled.jpg",
-          "funciones": [
-            "2026-11-12 16:30",
-            "2026-11-13 14:00",
-            "2026-11-15 18:45"
+            "2026-12-13 16:15"
           ]
         },
         {
@@ -627,100 +401,7 @@
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
           "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/wild_horse_nine-895746008-large.jpg",
           "funciones": [
-            "2026-11-13 18:30",
-            "2026-11-14 13:45",
-            "2026-11-15 16:30"
-          ]
-        },
-        {
-          "titulo": "La sinfonía de los bichos raros",
-          "original": "La sinfonía de los bichos raros",
-          "sede": "Colombo Americano, sala 1",
-          "anio": 2025,
-          "generos": [],
-          "duracion": 91,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/520436_12442__imagen__.jpg",
-          "funciones": [
-            "2026-11-14 16:00",
-            "2026-11-15 17:00"
-          ]
-        },
-        {
-          "titulo": "Bad Lieutenant",
-          "original": "Bad Lieutenant",
-          "sede": "Colombo Americano, sala 1",
-          "anio": 1992,
-          "generos": [],
-          "duracion": 96,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/MV5BMjA0NDkyNjY3OV5BMl5BanBnXkFtZTcwNDg5OTg5NA@@._V1_.jpg",
-          "funciones": [
-            "2026-11-14 19:00"
-          ]
-        },
-        {
-          "titulo": "El cielo dividido",
-          "original": "El cielo dividido",
-          "sede": "Colombo Americano, sala 2",
-          "anio": 1964,
-          "generos": [],
-          "duracion": 113,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/der_geteilte_himmel-752435756-large.jpg",
-          "funciones": [
-            "2026-11-10 15:00"
-          ]
-        },
-        {
-          "titulo": "Manual para invocar fantasmas",
-          "original": "Manual para invocar fantasmas",
-          "sede": "Colombo Americano, sala 2",
-          "anio": 2026,
-          "generos": [],
-          "duracion": 71,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/MPIF_Afiche-scaled.jpg",
-          "funciones": [
-            "2026-11-11 18:30"
-          ]
-        },
-        {
-          "titulo": "Kalibre 35",
-          "original": "Kalibre 35",
-          "sede": "Colombo Americano, sala 2",
-          "anio": 2000,
-          "generos": [],
-          "duracion": 115,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/57150_136__imagen__.jpg",
-          "funciones": [
-            "2026-11-12 19:00"
-          ]
-        },
-        {
-          "titulo": "Las pesadillas del siervo",
-          "original": "Las pesadillas del siervo",
-          "sede": "Colombo Americano, sala 2",
-          "anio": 2026,
-          "generos": [],
-          "duracion": 70,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/POSTER-lpds-14-10-26-scaled.jpg",
-          "funciones": [
-            "2026-11-14 17:00"
+            "2026-12-13 18:30"
           ]
         }
       ]
@@ -728,8 +409,8 @@
     {
       "nombre": "MAMM (cine)",
       "url": "https://www.elmamm.org/cine/",
-      "leida": "2026-11-10",
-      "estado": "Leída el 2026-11-10: 25 fichas leídas; 13 con función en los próximos 8 días.",
+      "leida": "2026-12-11",
+      "estado": "Leída el 2026-12-11: 19 fichas leídas; 11 con función en los próximos 8 días.",
       "peliculas": [
         {
           "titulo": "Caballo salvaje nueve",
@@ -743,8 +424,7 @@
           "url": "https://www.elmamm.org/producto/47244/",
           "poster": "https://www.elmamm.org/content/uploads/2026/09/Fotograma_CaballoSalvaje.jpg",
           "funciones": [
-            "2026-11-13 21:10",
-            "2026-11-14 19:00"
+            "2026-12-13 18:00"
           ]
         },
         {
@@ -759,68 +439,69 @@
           "url": "https://www.elmamm.org/producto/babystar/",
           "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma_Babystar.jpg",
           "funciones": [
-            "2026-11-13 16:20",
-            "2026-11-16 18:10"
+            "2026-12-11 21:20"
           ]
         },
         {
-          "titulo": "Digger",
-          "original": "Digger",
+          "titulo": "¡Behemoth!",
+          "original": "¡Behemoth!",
           "sede": "MAMM",
           "anio": 2026,
           "generos": [],
-          "duracion": 128,
+          "duracion": 124,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/digger/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/09/Fotograma_Digger.jpg",
+          "url": "https://www.elmamm.org/producto/behemoth/",
+          "poster": "https://www.elmamm.org/content/uploads/2026/12/Fotograma_Behemoth.jpg",
           "funciones": [
-            "2026-11-14 21:20"
+            "2026-12-11 15:50",
+            "2026-12-13 20:20"
           ]
         },
         {
-          "titulo": "Donde comienza el río",
-          "original": "Donde comienza el río",
+          "titulo": "Josephine",
+          "original": "Josephine",
           "sede": "MAMM",
           "anio": 2026,
           "generos": [],
-          "duracion": 102,
+          "duracion": 121,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/donde-comienza-el-rio/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/09/Fotograma_Dondecomienzaelrio.jpg",
+          "url": "https://www.elmamm.org/producto/josephine/",
+          "poster": "https://www.elmamm.org/content/uploads/2026/11/Fotograma_Josephine.jpg",
           "funciones": [
-            "2026-11-11 16:20"
+            "2026-12-12 18:00"
           ]
         },
         {
-          "titulo": "El gran falsificador",
-          "original": "El gran falsificador",
+          "titulo": "La gallina Hen",
+          "original": "La gallina Hen",
           "sede": "MAMM",
-          "anio": 2026,
+          "anio": 2025,
           "generos": [],
-          "duracion": 128,
+          "duracion": 96,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/el-gran-falsificador/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/09/Fotograma_Elgranfalsificador.jpg",
+          "url": "https://www.elmamm.org/producto/la-gallina-hen/",
+          "poster": "https://www.elmamm.org/content/uploads/2026/11/Fotograma_Hen.jpg",
           "funciones": [
-            "2026-11-16 13:30"
+            "2026-12-16 19:00"
           ]
         },
         {
-          "titulo": "KMKZ: salvaje, libre y valiente",
-          "original": "KMKZ: salvaje, libre y valiente",
+          "titulo": "La perra",
+          "original": "La perra",
           "sede": "MAMM",
           "anio": 2026,
           "generos": [],
-          "duracion": 88,
+          "duracion": 112,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/kmkz-salvaje-libre-y-valiente/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma-KMKZ.jpg",
+          "url": "https://www.elmamm.org/producto/la-perra/",
+          "poster": "https://www.elmamm.org/content/uploads/2026/11/Fotograma_LaPerra.jpg",
           "funciones": [
-            "2026-11-13 14:30"
+            "2026-12-12 12:50",
+            "2026-12-16 21:00"
           ]
         },
         {
@@ -835,23 +516,22 @@
           "url": "https://www.elmamm.org/producto/las-pesadillas-del-siervo/",
           "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma_Laspesadillasdelsiervo.jpg",
           "funciones": [
-            "2026-11-11 18:30"
+            "2026-12-11 14:15"
           ]
         },
         {
-          "titulo": "María Antonieta",
-          "original": "María Antonieta",
+          "titulo": "Minotauro",
+          "original": "Minotauro",
           "sede": "MAMM",
-          "anio": 2006,
+          "anio": 2026,
           "generos": [],
-          "duracion": 124,
+          "duracion": 140,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/maria-antonieta/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/11/Fotograma_MariaAntonieta.jpg",
+          "url": "https://www.elmamm.org/producto/minotauro/",
+          "poster": "https://www.elmamm.org/content/uploads/2026/09/Fotograma_Minotauro.jpg",
           "funciones": [
-            "2026-11-13 18:30",
-            "2026-11-14 16:30"
+            "2026-12-13 15:20"
           ]
         },
         {
@@ -866,22 +546,7 @@
           "url": "https://www.elmamm.org/producto/resurrection/",
           "poster": "https://www.elmamm.org/content/uploads/2026/08/Fotograma_Resurrection.jpeg",
           "funciones": [
-            "2026-11-15 13:00"
-          ]
-        },
-        {
-          "titulo": "Seis meses en el edificio rosa con azul",
-          "original": "Seis meses en el edificio rosa con azul",
-          "sede": "MAMM",
-          "anio": 2026,
-          "generos": [],
-          "duracion": 105,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/seis-meses-en-el-edificio-rosa-con-azul/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotogram_Seismeses.jpg",
-          "funciones": [
-            "2026-11-16 16:00"
+            "2026-12-12 15:00"
           ]
         },
         {
@@ -896,24 +561,7 @@
           "url": "https://www.elmamm.org/producto/sensatez-y-sentimiento/",
           "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma_Sensatez.jpg",
           "funciones": [
-            "2026-11-14 14:00",
-            "2026-11-15 16:00"
-          ]
-        },
-        {
-          "titulo": "Tierra de mi padre",
-          "original": "Tierra de mi padre",
-          "sede": "MAMM",
-          "anio": 2026,
-          "generos": [],
-          "duracion": 82,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/tierra-de-mi-padre/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/08/Fotograma_Tierrademipadre.jpeg",
-          "funciones": [
-            "2026-11-14 12:20",
-            "2026-11-15 21:05"
+            "2026-12-13 12:50"
           ]
         },
         {
@@ -928,8 +576,7 @@
           "url": "https://www.elmamm.org/producto/wildwood/",
           "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma_Wildwood.jpg",
           "funciones": [
-            "2026-11-15 18:30",
-            "2026-11-16 20:10"
+            "2026-12-12 20:20"
           ]
         }
       ]

@@ -1,7 +1,7 @@
 {
   "verificado": "2026-12-11",
   "ciudad": "Medellín",
-  "nota": "Películas con función subtitulada o en idioma original en Medellín entre hoy y la próxima semana (ópera, ballet, teatro y documentales de arte: los próximos 120 días). Cine Colombia leída el 2026-12-11; las otras salas, el 2026-11-10. Cada botón abre la sala en vivo para ver horarios.",
+  "nota": "Películas con función subtitulada o en idioma original en Medellín entre hoy y la próxima semana (ópera, ballet, teatro y documentales de arte: los próximos 120 días). Cine Colombia leída el 2026-12-11; las otras salas, el 2026-12-11. Cada botón abre la sala en vivo para ver horarios.",
   "peliculas": [
     {
       "titulo": "Avengers: Doomsday",
@@ -32,21 +32,11 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-16",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
+            "2026-12-16"
           ],
           "funciones": [
             "2026-12-16 00:20",
-            "2026-12-16 20:45",
-            "2026-12-19 20:45",
-            "2026-12-20 20:45",
-            "2026-12-21 20:45",
-            "2026-12-22 20:45",
-            "2026-12-23 20:45"
+            "2026-12-16 20:45"
           ],
           "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
         },
@@ -56,98 +46,27 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-16",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23",
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
+            "2026-12-16"
           ],
           "funciones": [
             "2026-12-16 00:05",
             "2026-12-16 00:25",
             "2026-12-16 00:45",
+            "2026-12-16 01:05",
+            "2026-12-16 11:20",
+            "2026-12-16 12:10",
             "2026-12-16 12:55",
+            "2026-12-16 15:00",
             "2026-12-16 15:15",
+            "2026-12-16 15:30",
             "2026-12-16 18:10",
             "2026-12-16 18:50",
+            "2026-12-16 19:15",
+            "2026-12-16 19:25",
             "2026-12-16 20:05",
             "2026-12-16 20:45",
             "2026-12-16 21:45",
-            "2026-12-16 22:25",
-            "2026-12-19 10:00",
-            "2026-12-19 12:55",
-            "2026-12-19 13:35",
-            "2026-12-19 15:15",
-            "2026-12-19 17:10",
-            "2026-12-19 18:10",
-            "2026-12-19 18:50",
-            "2026-12-19 20:05",
-            "2026-12-19 20:45",
-            "2026-12-19 21:45",
-            "2026-12-19 22:25",
-            "2026-12-20 10:00",
-            "2026-12-20 12:55",
-            "2026-12-20 13:35",
-            "2026-12-20 15:15",
-            "2026-12-20 17:10",
-            "2026-12-20 18:10",
-            "2026-12-20 18:50",
-            "2026-12-20 20:05",
-            "2026-12-20 20:45",
-            "2026-12-20 21:45",
-            "2026-12-20 22:25",
-            "2026-12-21 10:00",
-            "2026-12-21 12:55",
-            "2026-12-21 13:35",
-            "2026-12-21 15:15",
-            "2026-12-21 17:10",
-            "2026-12-21 18:10",
-            "2026-12-21 18:50",
-            "2026-12-21 20:05",
-            "2026-12-21 20:45",
-            "2026-12-21 21:45",
-            "2026-12-21 22:25",
-            "2026-12-22 10:00",
-            "2026-12-22 12:55",
-            "2026-12-22 13:35",
-            "2026-12-22 15:15",
-            "2026-12-22 17:10",
-            "2026-12-22 18:10",
-            "2026-12-22 18:50",
-            "2026-12-22 20:05",
-            "2026-12-22 20:45",
-            "2026-12-22 21:45",
-            "2026-12-22 22:25",
-            "2026-12-23 10:00",
-            "2026-12-23 12:55",
-            "2026-12-23 13:35",
-            "2026-12-23 15:15",
-            "2026-12-23 17:10",
-            "2026-12-23 18:10",
-            "2026-12-23 18:50",
-            "2026-12-23 20:05",
-            "2026-12-23 20:45",
-            "2026-12-23 21:45",
-            "2026-12-23 22:25",
-            "2026-12-25 18:10",
-            "2026-12-25 21:45",
-            "2026-12-26 18:10",
-            "2026-12-26 21:45",
-            "2026-12-27 18:10",
-            "2026-12-27 21:45",
-            "2026-12-28 18:10",
-            "2026-12-28 21:45",
-            "2026-12-29 18:10",
-            "2026-12-29 21:45",
-            "2026-12-30 18:10",
-            "2026-12-30 21:45"
+            "2026-12-16 22:25"
           ],
           "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
         }
@@ -184,12 +103,7 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
+            "2026-12-18"
           ],
           "funciones": [
             "2026-12-18 10:40",
@@ -197,37 +111,7 @@
             "2026-12-18 14:55",
             "2026-12-18 17:50",
             "2026-12-18 21:25",
-            "2026-12-18 22:05",
-            "2026-12-19 10:40",
-            "2026-12-19 14:15",
-            "2026-12-19 14:55",
-            "2026-12-19 17:50",
-            "2026-12-19 21:25",
-            "2026-12-19 22:05",
-            "2026-12-20 10:40",
-            "2026-12-20 14:15",
-            "2026-12-20 14:55",
-            "2026-12-20 17:50",
-            "2026-12-20 21:25",
-            "2026-12-20 22:05",
-            "2026-12-21 10:40",
-            "2026-12-21 14:15",
-            "2026-12-21 14:55",
-            "2026-12-21 17:50",
-            "2026-12-21 21:25",
-            "2026-12-21 22:05",
-            "2026-12-22 10:40",
-            "2026-12-22 14:15",
-            "2026-12-22 14:55",
-            "2026-12-22 17:50",
-            "2026-12-22 21:25",
-            "2026-12-22 22:05",
-            "2026-12-23 10:40",
-            "2026-12-23 14:15",
-            "2026-12-23 14:55",
-            "2026-12-23 17:50",
-            "2026-12-23 21:25",
-            "2026-12-23 22:05"
+            "2026-12-18 22:05"
           ],
           "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3"
         },
@@ -248,225 +132,82 @@
       "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931"
     },
     {
-      "titulo": "Wildwood",
-      "original": "Wildwood",
-      "slug": "wildwood",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 21:40",
-            "2026-11-11 21:40"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/wildwood"
-        },
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-15"
-          ],
-          "funciones": [
-            "2026-11-10 17:00",
-            "2026-11-15 14:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-15",
-            "2026-11-16"
-          ],
-          "funciones": [
-            "2026-11-15 18:30",
-            "2026-11-16 20:10"
-          ],
-          "url": "https://www.elmamm.org/producto/wildwood/"
-        }
-      ],
+      "titulo": "Josephine",
+      "original": "Josephine",
+      "slug": "josephine",
       "generos": [
-        "Animación"
-      ],
-      "duracion": 135,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt2056785",
-        "nota": 8.5,
-        "votos": 39206
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Caballo Salvaje Nueve",
-      "original": "Caballo Salvaje Nueve",
-      "slug": "caballo-salvaje-nueve",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 14:50",
-            "2026-11-11 14:50"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/caballo-salvaje-nueve"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-13",
-            "2026-11-14"
-          ],
-          "funciones": [
-            "2026-11-13 21:10",
-            "2026-11-14 19:00"
-          ],
-          "url": "https://www.elmamm.org/producto/47244/"
-        }
-      ],
-      "generos": [
-        "Comedia"
-      ],
-      "duracion": 120,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt15799564",
-        "nota": 8.1,
-        "votos": 34997,
-        "dudoso": true
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Digger",
-      "original": "Digger",
-      "slug": "digger",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-11",
-            "2026-11-12"
-          ],
-          "funciones": [
-            "2026-11-11 16:30",
-            "2026-11-12 14:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-14"
-          ],
-          "funciones": [
-            "2026-11-14 21:20"
-          ],
-          "url": "https://www.elmamm.org/producto/digger/"
-        }
-      ],
-      "duracion": 128,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2E0YTg1M2YtOGQyYi00NDFkLTk3NzUtYmEyNTZhYThhZDQ0XkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt31450459",
-        "nota": 7.5,
-        "votos": 49809
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2E0YTg1M2YtOGQyYi00NDFkLTk3NzUtYmEyNTZhYThhZDQ0XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "El gran falsificador",
-      "original": "El gran falsificador",
-      "slug": "el-gran-falsificador",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-12",
-            "2026-11-13",
-            "2026-11-15"
-          ],
-          "funciones": [
-            "2026-11-12 16:30",
-            "2026-11-13 14:00",
-            "2026-11-15 18:45"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-16"
-          ],
-          "funciones": [
-            "2026-11-16 13:30"
-          ],
-          "url": "https://www.elmamm.org/producto/el-gran-falsificador/"
-        }
-      ],
-      "duracion": 128,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BODJiNzA2MjAtYmJkYi00M2M3LWJlYTctYTc0ZWQ1ZDIxOTdiXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt35495035",
-        "nota": 7,
-        "votos": 2595,
-        "dudoso": true
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BODJiNzA2MjAtYmJkYi00M2M3LWJlYTctYTc0ZWQ1ZDIxOTdiXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Godzilla Minus Zero / Minus Color",
-      "original": "Godzilla Minus Zero / Minus Color",
-      "slug": "godzilla-minus-zero-minus-color",
-      "generos": [
-        "Acción",
-        "Aventura",
+        "Crimen",
+        "Suspenso",
         "Drama"
       ],
-      "duracion": 135,
+      "duracion": 121,
       "alternativo": false,
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Viva Envigado",
+          "sede": "Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/josephine"
+        },
+        {
+          "cadena": "Colombo Americano",
+          "sede": "Colombo Americano, sala 1",
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12"
+          ],
+          "funciones": [
+            "2026-12-11 16:45",
+            "2026-12-12 19:00"
+          ],
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+        },
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-12"
+          ],
+          "funciones": [
+            "2026-12-12 18:00"
+          ],
+          "url": "https://www.elmamm.org/producto/josephine/"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt32321285",
+        "nota": 8,
+        "votos": 2287
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "La Nueva Focker",
+      "original": "Focker in Law",
+      "slug": "focker-in-law",
+      "generos": [
+        "Comedia"
+      ],
+      "duracion": 105,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Oviedo · Viva Envigado",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
@@ -476,7 +217,7 @@
             "2026-12-14",
             "2026-12-15"
           ],
-          "url": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color"
+          "url": "https://www.cinecolombia.com/peliculas/focker-in-law"
         },
         {
           "cadena": "Cinemark",
@@ -484,30 +225,179 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-10"
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
           ],
           "funciones": [
-            "2026-11-10 15:10",
-            "2026-11-10 17:45",
-            "2026-11-10 21:00",
-            "2026-11-10 22:00"
+            "2026-12-11 14:30",
+            "2026-12-11 20:10",
+            "2026-12-12 15:40",
+            "2026-12-12 20:40",
+            "2026-12-13 15:40",
+            "2026-12-13 20:40",
+            "2026-12-14 14:30",
+            "2026-12-14 20:10",
+            "2026-12-15 14:50",
+            "2026-12-15 21:20"
           ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/godzilla-minus-zero"
+          "url": "https://www.cinemark.com.co/cartelera/medellin/la-nueva-focker"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark Arkadia",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-14"
+          ],
+          "funciones": [
+            "2026-12-14 21:00"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/la-nueva-focker"
         }
       ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt34384661",
-        "nota": 7.8,
-        "votos": 36140,
-        "dudoso": true
+        "id": "tt34966140",
+        "nota": 6.3,
+        "votos": 9054
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "KMKZ: Salvaje, Libre y Valiente",
-      "original": "KMKZ: Salvaje, Libre y Valiente",
-      "slug": "kmkz-salvaje-libre-y-valiente",
+      "titulo": "Realmente Amor",
+      "original": "Love Actually",
+      "slug": "love-actually",
+      "generos": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "duracion": 135,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Oviedo · Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/love-actually"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark Arkadia",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "funciones": [
+            "2026-12-11 20:00",
+            "2026-12-12 22:00",
+            "2026-12-13 22:00",
+            "2026-12-14 20:00",
+            "2026-12-15 21:50"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/realmente-amor-re"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "funciones": [
+            "2026-12-11 20:30",
+            "2026-12-12 21:20",
+            "2026-12-13 21:20",
+            "2026-12-14 20:30",
+            "2026-12-15 21:00"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/realmente-amor-re"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt0314331",
+        "nota": 7.5,
+        "votos": 589307
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "¡Behemoth! Una vida. En piezas.",
+      "original": "Behemoth!",
+      "slug": "behemoth",
+      "generos": [
+        "Drama",
+        "Música"
+      ],
+      "duracion": 124,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Oviedo · Viva Envigado · Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/behemoth"
+        },
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-13"
+          ],
+          "funciones": [
+            "2026-12-11 15:50",
+            "2026-12-13 20:20"
+          ],
+          "url": "https://www.elmamm.org/producto/behemoth/"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt36415529",
+        "nota": 7.2,
+        "votos": 4025
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "La gallina Hen",
+      "original": "La gallina Hen",
+      "slug": "la-gallina-hen",
       "donde": [
         {
           "cadena": "Colombo Americano",
@@ -515,12 +405,10 @@
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "fechas": [
-            "2026-11-11",
-            "2026-11-13"
+            "2026-12-13"
           ],
           "funciones": [
-            "2026-11-11 19:00",
-            "2026-11-13 18:00"
+            "2026-12-13 16:15"
           ],
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
         },
@@ -530,17 +418,68 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-13"
+            "2026-12-16"
           ],
           "funciones": [
-            "2026-11-13 14:30"
+            "2026-12-16 19:00"
           ],
-          "url": "https://www.elmamm.org/producto/kmkz-salvaje-libre-y-valiente/"
+          "url": "https://www.elmamm.org/producto/la-gallina-hen/"
         }
       ],
-      "duracion": 87,
+      "duracion": 96,
       "alternativo": false,
-      "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/POSTER-2026-CON-laureles-ganadoreslow.jpg"
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTFhOWExMzAtYWEzNi00MWM3LTk5NmItNDI4MGNjMDA4ZTRhXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt29283995",
+        "nota": 6.9,
+        "votos": 2292,
+        "dudoso": true
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMTFhOWExMzAtYWEzNi00MWM3LTk5NmItNDI4MGNjMDA4ZTRhXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "La perra",
+      "original": "La perra",
+      "slug": "la-perra",
+      "donde": [
+        {
+          "cadena": "Colombo Americano",
+          "sede": "Colombo Americano, sala 1",
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "fechas": [
+            "2026-12-11"
+          ],
+          "funciones": [
+            "2026-12-11 19:00"
+          ],
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+        },
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-12",
+            "2026-12-16"
+          ],
+          "funciones": [
+            "2026-12-12 12:50",
+            "2026-12-16 21:00"
+          ],
+          "url": "https://www.elmamm.org/producto/la-perra/"
+        }
+      ],
+      "duracion": 112,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjc0MzRiMGEtZWY4Yy00NTUxLThlZTEtMWFmNDRlM2UxYWUwXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt38468551",
+        "nota": 5.9,
+        "votos": 109
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYjc0MzRiMGEtZWY4Yy00NTUxLThlZTEtMWFmNDRlM2UxYWUwXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Las pesadillas del siervo",
@@ -549,14 +488,14 @@
       "donde": [
         {
           "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 2",
+          "sede": "Colombo Americano, sala 1",
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "fechas": [
-            "2026-11-14"
+            "2026-12-13"
           ],
           "funciones": [
-            "2026-11-14 17:00"
+            "2026-12-13 14:30"
           ],
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
         },
@@ -566,10 +505,10 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-11"
+            "2026-12-11"
           ],
           "funciones": [
-            "2026-11-11 18:30"
+            "2026-12-11 14:15"
           ],
           "url": "https://www.elmamm.org/producto/las-pesadillas-del-siervo/"
         }
@@ -611,52 +550,26 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-18",
-            "2026-11-19",
-            "2026-11-21",
-            "2026-11-22",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25"
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
           ],
           "funciones": [
-            "2026-11-18 14:30",
-            "2026-11-18 17:20",
-            "2026-11-18 18:00",
-            "2026-11-18 20:50",
-            "2026-11-18 21:30",
-            "2026-11-19 14:30",
-            "2026-11-19 17:20",
-            "2026-11-19 18:00",
-            "2026-11-19 20:50",
-            "2026-11-19 21:30",
-            "2026-11-21 11:00",
-            "2026-11-21 14:30",
-            "2026-11-21 17:00",
-            "2026-11-21 18:00",
-            "2026-11-21 20:30",
-            "2026-11-21 21:30",
-            "2026-11-22 11:00",
-            "2026-11-22 14:30",
-            "2026-11-22 17:00",
-            "2026-11-22 18:00",
-            "2026-11-22 20:30",
-            "2026-11-22 21:30",
-            "2026-11-23 14:30",
-            "2026-11-23 17:20",
-            "2026-11-23 18:00",
-            "2026-11-23 20:50",
-            "2026-11-23 21:30",
-            "2026-11-24 14:30",
-            "2026-11-24 17:20",
-            "2026-11-24 18:00",
-            "2026-11-24 20:50",
-            "2026-11-24 21:30",
-            "2026-11-25 14:30",
-            "2026-11-25 17:20",
-            "2026-11-25 18:00",
-            "2026-11-25 20:50",
-            "2026-11-25 21:30"
+            "2026-12-11 13:50",
+            "2026-12-11 18:00",
+            "2026-12-11 21:50",
+            "2026-12-12 11:30",
+            "2026-12-12 16:00",
+            "2026-12-12 19:50",
+            "2026-12-13 11:30",
+            "2026-12-13 16:00",
+            "2026-12-13 19:50",
+            "2026-12-14 13:50",
+            "2026-12-14 18:00",
+            "2026-12-14 21:50",
+            "2026-12-15 20:00"
           ],
           "url": "https://www.cinemark.com.co/cartelera/medellin/juegos-del-hambre-amanecer"
         }
@@ -670,38 +583,65 @@
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Rápido y Furioso",
-      "original": "Rápido y Furioso",
-      "slug": "rapido-y-furioso",
+      "titulo": "Minotauro",
+      "original": "Minotauro",
+      "slug": "minotauro",
       "donde": [
         {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
+          "cadena": "Colombo Americano",
+          "sede": "Colombo Americano, sala 1",
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12"
+          ],
+          "funciones": [
+            "2026-12-11 14:00",
+            "2026-12-12 16:30"
+          ],
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+        },
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-12",
-            "2026-11-13",
-            "2026-11-14",
-            "2026-11-15",
-            "2026-11-16",
-            "2026-11-17"
+            "2026-12-13"
           ],
           "funciones": [
-            "2026-11-12 18:40",
-            "2026-11-12 22:10",
-            "2026-11-13 18:40",
-            "2026-11-13 22:10",
-            "2026-11-14 18:40",
-            "2026-11-14 22:10",
-            "2026-11-15 18:40",
-            "2026-11-15 22:10",
-            "2026-11-16 18:40",
-            "2026-11-16 22:10",
-            "2026-11-17 18:40",
-            "2026-11-17 22:10"
+            "2026-12-13 15:20"
           ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/rapido-y-furioso-re"
+          "url": "https://www.elmamm.org/producto/minotauro/"
+        }
+      ],
+      "duracion": 140,
+      "alternativo": false,
+      "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Poster_Minotauro_PaginaWeb-1.webp"
+    },
+    {
+      "titulo": "Noche Sin Paz 2",
+      "original": "Violent Night 2",
+      "slug": "violent-night-2",
+      "generos": [
+        "Acción",
+        "Comedia"
+      ],
+      "duracion": 110,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/violent-night-2"
         },
         {
           "cadena": "Cinemark",
@@ -709,218 +649,68 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-16"
-          ],
-          "funciones": [
-            "2026-11-16 20:10"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/rapido-y-furioso-re"
-        }
-      ],
-      "generos": [
-        "Acción"
-      ],
-      "duracion": 110,
-      "alternativo": false,
-      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6adf8263e2e35737929f5159/common/rapido-y-furioso-re-113897-1793110705358"
-    },
-    {
-      "titulo": "Resurrection",
-      "original": "Resurrection",
-      "slug": "resurrection",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-12"
-          ],
-          "funciones": [
-            "2026-11-10 14:00",
-            "2026-11-12 19:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-15"
-          ],
-          "funciones": [
-            "2026-11-15 13:00"
-          ],
-          "url": "https://www.elmamm.org/producto/resurrection/"
-        }
-      ],
-      "duracion": 160,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGQ2ODE0M2QtODUzMS00OGIyLTlmZWItZGMwM2E2MDg5YWUxXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt29002950",
-        "nota": 7.2,
-        "votos": 6319
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZGQ2ODE0M2QtODUzMS00OGIyLTlmZWItZGMwM2E2MDg5YWUxXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Tierra de mi padre",
-      "original": "Tierra de mi padre",
-      "slug": "tierra-de-mi-padre",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11",
-            "2026-11-13"
-          ],
-          "funciones": [
-            "2026-11-10 19:15",
-            "2026-11-11 14:30",
-            "2026-11-13 16:30"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-14",
-            "2026-11-15"
-          ],
-          "funciones": [
-            "2026-11-14 12:20",
-            "2026-11-15 21:05"
-          ],
-          "url": "https://www.elmamm.org/producto/tierra-de-mi-padre/"
-        }
-      ],
-      "duracion": 82,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt37304295",
-        "nota": 7.3,
-        "votos": 6797,
-        "dudoso": true
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "¡Behemoth! Una vida. En piezas.",
-      "original": "Behemoth!",
-      "slug": "behemoth",
-      "generos": [
-        "Drama",
-        "Música"
-      ],
-      "duracion": 124,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Oviedo · Viva Envigado · Vizcaya",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-11",
             "2026-12-12",
             "2026-12-13",
-            "2026-12-14",
-            "2026-12-15",
-            "2026-12-16"
+            "2026-12-15"
           ],
-          "url": "https://www.cinecolombia.com/peliculas/behemoth"
+          "funciones": [
+            "2026-12-12 21:10",
+            "2026-12-13 21:10",
+            "2026-12-15 21:40"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/noche-sin-paz-2"
         }
       ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt36415529",
-        "nota": 7.2,
-        "votos": 4025
+        "id": "tt32432428",
+        "nota": 6.4,
+        "votos": 3523
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "A Cualquier Precio",
-      "original": "A Cualquier Precio",
-      "slug": "a-cualquier-precio",
+      "titulo": "Wildwood: El bosque salvaje",
+      "original": "Wildwood: El bosque salvaje",
+      "slug": "wildwood-el-bosque-salvaje",
       "donde": [
         {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
+          "cadena": "Colombo Americano",
+          "sede": "Colombo Americano, sala 1",
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "fechas": [
+            "2026-12-12"
+          ],
+          "funciones": [
+            "2026-12-12 14:00"
+          ],
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+        },
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-10",
-            "2026-11-11"
+            "2026-12-12"
           ],
           "funciones": [
-            "2026-11-10 20:10",
-            "2026-11-11 20:10"
+            "2026-12-12 20:20"
           ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/a-cualquier-precio"
+          "url": "https://www.elmamm.org/producto/wildwood/"
         }
       ],
-      "generos": [
-        "Acción"
-      ],
-      "duracion": 105,
+      "duracion": 132,
       "alternativo": false,
-      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ae11a3e324b4c65989b9cbe/common/a-cualquier-precio-113957-1793807236657"
-    },
-    {
-      "titulo": "Akira",
-      "original": "Akira",
-      "slug": "akira",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-12",
-            "2026-11-13",
-            "2026-11-14",
-            "2026-11-15",
-            "2026-11-16",
-            "2026-11-17"
-          ],
-          "funciones": [
-            "2026-11-12 18:20",
-            "2026-11-13 18:20",
-            "2026-11-14 18:20",
-            "2026-11-15 18:20",
-            "2026-11-16 18:20",
-            "2026-11-17 18:20"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/akira-re"
-        }
-      ],
-      "generos": [
-        "Animación"
-      ],
-      "duracion": 125,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNzlhZGRmZGEtM2ZjNC00MWRmLTk0MDctYzU1NzAzODIxYzEyXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt0094625",
-        "nota": 8,
-        "votos": 234774
+        "id": "tt2056785",
+        "nota": 8.5,
+        "votos": 39206,
+        "dudoso": true
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNzlhZGRmZGEtM2ZjNC00MWRmLTk0MDctYzU1NzAzODIxYzEyXkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Babystar",
@@ -933,12 +723,10 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-13",
-            "2026-11-16"
+            "2026-12-11"
           ],
           "funciones": [
-            "2026-11-13 16:20",
-            "2026-11-16 18:10"
+            "2026-12-11 21:20"
           ],
           "url": "https://www.elmamm.org/producto/babystar/"
         }
@@ -952,35 +740,6 @@
         "votos": 262
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMjQ0YjAzZGEtYjgyOC00ZTdhLWE1YTQtZWZhOGRjZjk4N2ZiXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Bad Lieutenant",
-      "original": "Bad Lieutenant",
-      "slug": "bad-lieutenant",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-14"
-          ],
-          "funciones": [
-            "2026-11-14 19:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        }
-      ],
-      "duracion": 96,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMzVhMGI1OWUtMTEwNy00MWMyLTgwZjgtMTBjYTk1YmExMDNlXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt0103759",
-        "nota": 7,
-        "votos": 53870
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMzVhMGI1OWUtMTEwNy00MWMyLTgwZjgtMTBjYTk1YmExMDNlXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE",
@@ -1005,45 +764,9 @@
       ]
     },
     {
-      "titulo": "Clayface",
-      "original": "Clayface",
-      "slug": "clayface",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 19:10",
-            "2026-11-10 22:15",
-            "2026-11-11 19:10",
-            "2026-11-11 22:15"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/clayface"
-        }
-      ],
-      "generos": [
-        "Terror"
-      ],
-      "duracion": 110,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt34890576",
-        "nota": 7.4,
-        "votos": 73548
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Donde comienza el río",
-      "original": "Donde comienza el río",
-      "slug": "donde-comienza-el-rio",
+      "titulo": "Caballo salvaje nueve",
+      "original": "Caballo salvaje nueve",
+      "slug": "caballo-salvaje-nueve",
       "donde": [
         {
           "cadena": "MAMM (cine)",
@@ -1051,52 +774,29 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-11"
+            "2026-12-13"
           ],
           "funciones": [
-            "2026-11-11 16:20"
+            "2026-12-13 18:00"
           ],
-          "url": "https://www.elmamm.org/producto/donde-comienza-el-rio/"
+          "url": "https://www.elmamm.org/producto/47244/"
         }
       ],
-      "duracion": 102,
+      "duracion": 118,
       "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMDY3MzVjODYtZmE1NS00NzdiLTg4ODgtNThjODI0NTllZGFhXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt15461438",
-        "nota": 7.6,
-        "votos": 29,
+        "id": "tt15799564",
+        "nota": 8.1,
+        "votos": 34820,
         "dudoso": true
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMDY3MzVjODYtZmE1NS00NzdiLTg4ODgtNThjODI0NTllZGFhXkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "El cielo dividido",
-      "original": "El cielo dividido",
-      "slug": "el-cielo-dividido",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 2",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-10"
-          ],
-          "funciones": [
-            "2026-11-10 15:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        }
-      ],
-      "duracion": 113,
-      "alternativo": false,
-      "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/der_geteilte_himmel-752435756-large.jpg"
-    },
-    {
-      "titulo": "El Corazon de la Bestia",
-      "original": "El Corazon de la Bestia",
-      "slug": "el-corazon-de-la-bestia",
+      "titulo": "El Angel Guardian",
+      "original": "El Angel Guardian",
+      "slug": "el-angel-guardian",
       "donde": [
         {
           "cadena": "Cinemark",
@@ -1104,24 +804,33 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-10",
-            "2026-11-11"
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
           ],
           "funciones": [
-            "2026-11-10 15:20",
-            "2026-11-10 21:50",
-            "2026-11-11 15:20",
-            "2026-11-11 21:50"
+            "2026-12-11 15:00",
+            "2026-12-11 21:10",
+            "2026-12-12 15:20",
+            "2026-12-12 21:00",
+            "2026-12-13 15:20",
+            "2026-12-13 21:00",
+            "2026-12-14 15:00",
+            "2026-12-14 21:10",
+            "2026-12-15 14:40",
+            "2026-12-15 20:10"
           ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/el-corazon-de-la-bestia"
+          "url": "https://www.cinemark.com.co/cartelera/medellin/el-angel-guardian"
         }
       ],
       "generos": [
         "Acción"
       ],
-      "duracion": 100,
+      "duracion": 90,
       "alternativo": false,
-      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9595bf0e75d9870e67b412/common/el-corazon-de-la-bestia-112683-1788203374252"
+      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b087272b8d72ea3fb12dbfb/common/el-angel-guardian-113512-1795716181048"
     },
     {
       "titulo": "El Lago de los Cisnes",
@@ -1233,6 +942,42 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZjkyZGI0ZDMtOGVkOC00NzZjLThjMjEtODkxNGFkZjk0M2M3XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
+      "titulo": "Godzilla Minus Zero / Minus Color",
+      "original": "Godzilla Minus Zero / Minus Color",
+      "slug": "godzilla-minus-zero-minus-color",
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "duracion": 135,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Viva Envigado",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color"
+        }
+      ],
+      "imdb": {
+        "id": "tt34384661",
+        "nota": 7.8,
+        "votos": 36140,
+        "dudoso": true
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
       "titulo": "James McNeill Whistler",
       "original": "James McNeill Whistler",
       "slug": "james-mcneill-whistler",
@@ -1259,71 +1004,6 @@
       ],
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BODI0N2I1MmEtNThlNi00OGM5LWFmYWMtNGZiOTk0MDg1OTEwXkEyXkFqcGc@._V1_UX192_.jpg",
       "poster": "https://m.media-amazon.com/images/M/MV5BODI0N2I1MmEtNThlNi00OGM5LWFmYWMtNGZiOTk0MDg1OTEwXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Josephine",
-      "original": "Josephine",
-      "slug": "josephine",
-      "generos": [
-        "Crimen",
-        "Suspenso",
-        "Drama"
-      ],
-      "duracion": 121,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Vizcaya",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-11",
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15",
-            "2026-12-16"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/josephine"
-        }
-      ],
-      "imdb": {
-        "id": "tt32321285",
-        "nota": 8,
-        "votos": 2287
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Kalibre 35",
-      "original": "Kalibre 35",
-      "slug": "kalibre-35",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 2",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-12"
-          ],
-          "funciones": [
-            "2026-11-12 19:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        }
-      ],
-      "duracion": 115,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTQ2ODIxMDU4Ml5BMl5BanBnXkFtZTcwODk5NzUyMQ@@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt0244576",
-        "nota": 6.2,
-        "votos": 190
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMTQ2ODIxMDU4Ml5BMl5BanBnXkFtZTcwODk5NzUyMQ@@._V1_UX192_.jpg"
     },
     {
       "titulo": "La Audiencia",
@@ -1423,39 +1103,6 @@
       "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mozart_magic_flute.jpg/330px-Mozart_magic_flute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "titulo": "La Nueva Focker",
-      "original": "Focker in Law",
-      "slug": "focker-in-law",
-      "generos": [
-        "Comedia"
-      ],
-      "duracion": 105,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Oviedo · Viva Envigado",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-11",
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/focker-in-law"
-        }
-      ],
-      "imdb": {
-        "id": "tt34966140",
-        "nota": 6.3,
-        "votos": 9054
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
       "titulo": "La Psicópata",
       "original": "Victorian Psycho",
       "slug": "victorian-psycho",
@@ -1491,31 +1138,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNjdmNmYwMzEtMzJmYS00MDkxLThiNGItZjA0MGJlMjU4MTNmXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "La sinfonía de los bichos raros",
-      "original": "La sinfonía de los bichos raros",
-      "slug": "la-sinfonia-de-los-bichos-raros",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-14",
-            "2026-11-15"
-          ],
-          "funciones": [
-            "2026-11-14 16:00",
-            "2026-11-15 17:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        }
-      ],
-      "duracion": 91,
-      "alternativo": false,
-      "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/520436_12442__imagen__.jpg"
-    },
-    {
       "titulo": "Las Amistades Peligrosas",
       "original": "Les Liaisons Dangereuses",
       "slug": "les-liaisons-dangereuses",
@@ -1542,34 +1164,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZWJkNjg2N2YtYjMzMS00MTQ2LWE1ZjEtOWE1MjkzYmRkZDNmXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Madre Siniestra",
-      "original": "Madre Siniestra",
-      "slug": "madre-siniestra",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 17:10",
-            "2026-11-11 17:10"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/madre-siniestra"
-        }
-      ],
-      "generos": [
-        "Terror"
-      ],
-      "duracion": 95,
-      "alternativo": false,
-      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aa1c0a66ec86f08f0fe7354/common/madre-siniestra-112853-1793221391118"
-    },
-    {
       "titulo": "Manon",
       "original": "Manon",
       "slug": "manon",
@@ -1592,93 +1186,6 @@
       ],
       "poster_imdb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/FarrarAsManon.jpg/330px-FarrarAsManon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/FarrarAsManon.jpg/330px-FarrarAsManon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "titulo": "Manual para invocar fantasmas",
-      "original": "Manual para invocar fantasmas",
-      "slug": "manual-para-invocar-fantasmas",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 2",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-11 18:30"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        }
-      ],
-      "duracion": 71,
-      "alternativo": false,
-      "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/MPIF_Afiche-scaled.jpg"
-    },
-    {
-      "titulo": "María Antonieta",
-      "original": "María Antonieta",
-      "slug": "maria-antonieta",
-      "donde": [
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-13",
-            "2026-11-14"
-          ],
-          "funciones": [
-            "2026-11-13 18:30",
-            "2026-11-14 16:30"
-          ],
-          "url": "https://www.elmamm.org/producto/maria-antonieta/"
-        }
-      ],
-      "duracion": 124,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMmE4NzQzNGItNTY4My00ZTBhLTk2ZjItZDJkMjRlYTE2MGRiXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt0422720",
-        "nota": 6.5,
-        "votos": 135146,
-        "dudoso": true
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMmE4NzQzNGItNTY4My00ZTBhLTk2ZjItZDJkMjRlYTE2MGRiXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Noche Sin Paz 2",
-      "original": "Violent Night 2",
-      "slug": "violent-night-2",
-      "generos": [
-        "Acción",
-        "Comedia"
-      ],
-      "duracion": 110,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Vizcaya",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-11",
-            "2026-12-12",
-            "2026-12-13"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/violent-night-2"
-        }
-      ],
-      "imdb": {
-        "id": "tt32432428",
-        "nota": 6.4,
-        "votos": 3523
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Notre-Dame de Paris",
@@ -1759,69 +1266,6 @@
       ]
     },
     {
-      "titulo": "Rammstein",
-      "original": "Rammstein",
-      "slug": "rammstein",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark Arkadia",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 18:40",
-            "2026-11-11 20:40"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/rammstein"
-        }
-      ],
-      "generos": [
-        "Musical"
-      ],
-      "duracion": 110,
-      "alternativo": true,
-      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aac1eea27c81b4b03905238/common/rammstein-113071-1789678652326"
-    },
-    {
-      "titulo": "Realmente Amor",
-      "original": "Love Actually",
-      "slug": "love-actually",
-      "generos": [
-        "Comedia",
-        "Drama",
-        "Romance"
-      ],
-      "duracion": 135,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Oviedo · Vizcaya",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-11",
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/love-actually"
-        }
-      ],
-      "imdb": {
-        "id": "tt0314331",
-        "nota": 7.5,
-        "votos": 589307
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
       "titulo": "Renoir & Love",
       "original": "Renoir & Love",
       "slug": "renoir-love",
@@ -1850,43 +1294,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMThmMzhjMjgtMGQxOC00MmE5LWI4MGYtMDExZDhjZWU0YTVmXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Rocky",
-      "original": "Rocky",
-      "slug": "rocky",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 18:10",
-            "2026-11-11 18:10"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/rocky"
-        }
-      ],
-      "generos": [
-        "Drama"
-      ],
-      "duracion": 120,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZDEyY2M2MGMtYjg5OC00ZWFjLWFkZDQtNmQzZTdiYmYzZTBkXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt0075148",
-        "nota": 8.1,
-        "votos": 711897
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZDEyY2M2MGMtYjg5OC00ZWFjLWFkZDQtNmQzZTdiYmYzZTBkXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Seis meses en el edificio rosa con azul",
-      "original": "Seis meses en el edificio rosa con azul",
-      "slug": "seis-meses-en-el-edificio-rosa-con-azul",
+      "titulo": "Resurrección",
+      "original": "Resurrección",
+      "slug": "resurreccion",
       "donde": [
         {
           "cadena": "MAMM (cine)",
@@ -1894,24 +1304,23 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-16"
+            "2026-12-12"
           ],
           "funciones": [
-            "2026-11-16 16:00"
+            "2026-12-12 15:00"
           ],
-          "url": "https://www.elmamm.org/producto/seis-meses-en-el-edificio-rosa-con-azul/"
+          "url": "https://www.elmamm.org/producto/resurrection/"
         }
       ],
-      "duracion": 105,
+      "duracion": 159,
       "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BOTZjNjE1ODMtNWM5OC00OWU0LWI1NTctYTAxN2I5YWYyMDBmXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzE2MjlmZTgtODA5Yy00YjQzLWJlNjEtMzVjMWIwYWQ2Yjk5XkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt41742035",
-        "nota": 6.9,
-        "votos": 93,
-        "dudoso": true
+        "id": "tt3450858",
+        "nota": 7.6,
+        "votos": 40
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTZjNjE1ODMtNWM5OC00OWU0LWI1NTctYTAxN2I5YWYyMDBmXkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYzE2MjlmZTgtODA5Yy00YjQzLWJlNjEtMzVjMWIwYWQ2Yjk5XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "Sensatez y sentimiento",
@@ -1924,12 +1333,10 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-11-14",
-            "2026-11-15"
+            "2026-12-13"
           ],
           "funciones": [
-            "2026-11-14 14:00",
-            "2026-11-15 16:00"
+            "2026-12-13 12:50"
           ],
           "url": "https://www.elmamm.org/producto/sensatez-y-sentimiento/"
         }
@@ -1940,7 +1347,7 @@
       "imdb": {
         "id": "tt13609648",
         "nota": 7.1,
-        "votos": 15329,
+        "votos": 15243,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNzNmM2E0OWItZWU2MC00M2I3LWEyZTQtYWIyYmZhOGEyOTY1XkEyXkFqcGc@._V1_UX192_.jpg"
@@ -1966,6 +1373,43 @@
           "url": "https://www.cinecolombia.com/peliculas/silent-night"
         }
       ]
+    },
+    {
+      "titulo": "Spider-Man Nuevo Día Ex",
+      "original": "Spider-Man Nuevo Día Ex",
+      "slug": "spider-man-nuevo-dia-ex",
+      "donde": [
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "funciones": [
+            "2026-12-11 19:30",
+            "2026-12-12 16:20",
+            "2026-12-12 20:00",
+            "2026-12-13 16:20",
+            "2026-12-13 20:00",
+            "2026-12-14 19:30",
+            "2026-12-15 16:50",
+            "2026-12-15 20:40"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/spider-man-nuevo-dia-ex"
+        }
+      ],
+      "generos": [
+        "Acción"
+      ],
+      "duracion": 150,
+      "alternativo": false,
+      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b101c29f2a228ddab94c234/common/spider-man-nuevo-dia-ex-114356-1796220253100"
     },
     {
       "titulo": "Spider-Man:Un Nuevo Día",
@@ -1994,7 +1438,7 @@
       "imdb": {
         "id": "tt22084616",
         "nota": 7.8,
-        "votos": 415162,
+        "votos": 414301,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_UX192_.jpg",
@@ -2027,42 +1471,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BY2M5NzM3NWEtMDgyOC00ODQyLWI5MTctZGRiNWRmNjRmNjk4XkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Verity",
-      "original": "Verity",
-      "slug": "verity",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-11-10",
-            "2026-11-11"
-          ],
-          "funciones": [
-            "2026-11-10 17:55",
-            "2026-11-10 21:10",
-            "2026-11-11 17:55",
-            "2026-11-11 21:10"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/verity"
-        }
-      ],
-      "generos": [
-        "Drama"
-      ],
-      "duracion": 120,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZmE0OWRiNzktY2MwMy00YzQ5LWFkMzctNjI1ZWQ1NTRiZGM3XkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt32261958",
-        "nota": 6,
-        "votos": 44672
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZmE0OWRiNzktY2MwMy00YzQ5LWFkMzctNjI1ZWQ1NTRiZGM3XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
       "titulo": "Wild Horse Nine",
       "original": "Wild Horse Nine",
       "slug": "wild-horse-nine",
@@ -2073,14 +1481,10 @@
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "fechas": [
-            "2026-11-13",
-            "2026-11-14",
-            "2026-11-15"
+            "2026-12-13"
           ],
           "funciones": [
-            "2026-11-13 18:30",
-            "2026-11-14 13:45",
-            "2026-11-15 16:30"
+            "2026-12-13 18:30"
           ],
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
         }
@@ -2091,7 +1495,7 @@
       "imdb": {
         "id": "tt15799564",
         "nota": 8.1,
-        "votos": 34997
+        "votos": 34820
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg"
     }
@@ -2105,22 +1509,22 @@
     {
       "nombre": "Procinal (Terminal del Sur)",
       "url": "https://www.procinal.com.co/ciudad/medellin",
-      "estado": "Leída el 2026-11-10: 9 entradas leídas; 0 en idioma original."
+      "estado": "Leída el 2026-12-11: 3 entradas leídas; 0 en idioma original."
     },
     {
       "nombre": "Cinemark",
       "url": "https://www.cinemark.com.co/cartelera/medellin",
-      "estado": "Leída el 2026-11-10: 21 películas en cartelera; 18 sedes con función en idioma original (todos los días que publica su web)."
+      "estado": "Leída el 2026-12-11: 14 películas en cartelera; 12 sedes con función en idioma original (todos los días que publica su web)."
     },
     {
       "nombre": "Colombo Americano",
       "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-      "estado": "Leída el 2026-11-10: 13 películas con función en los próximos 8 días."
+      "estado": "Leída el 2026-12-11: 7 películas con función en los próximos 8 días."
     },
     {
       "nombre": "MAMM (cine)",
       "url": "https://www.elmamm.org/cine/",
-      "estado": "Leída el 2026-11-10: 25 fichas leídas; 13 con función en los próximos 8 días."
+      "estado": "Leída el 2026-12-11: 19 fichas leídas; 11 con función en los próximos 8 días."
     }
   ],
   "imdb_leido": "2026-12-11"
