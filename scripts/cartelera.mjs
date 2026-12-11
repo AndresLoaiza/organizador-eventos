@@ -20,10 +20,17 @@ const UA = { 'user-agent': 'Mozilla/5.0 (organizador-eventos; uso personal)' };
 const UA_WIKI = { 'user-agent': 'OrganizadorEventos/1.0 (https://github.com/AndresLoaiza/organizador-eventos)' };
 const seco = process.argv.includes('--seco');
 
+// Cine Colombia a veces da 403 a los runners de GitHub por un rato: se espera y se reintenta.
+const ESPERAS_403 = [30, 120, 300];
+
 async function json(url) {
-  const r = await fetch(url, { headers: url.includes('wikipedia.org') ? UA_WIKI : UA });
-  if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
-  return r.json();
+  for (let intento = 0; ; intento++) {
+    const r = await fetch(url, { headers: url.includes('wikipedia.org') ? UA_WIKI : UA });
+    if (r.ok) return r.json();
+    if (r.status !== 403 || intento >= ESPERAS_403.length) throw new Error(`${url}: HTTP ${r.status}`);
+    console.warn(`${url}: HTTP 403, reintento en ${ESPERAS_403[intento]} s`);
+    await new Promise(ok => setTimeout(ok, ESPERAS_403[intento] * 1000));
+  }
 }
 
 const hoy = hoyMedellin();

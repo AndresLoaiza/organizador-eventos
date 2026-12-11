@@ -13,6 +13,11 @@ on:
   schedule:
     - cron: '0 13 * * 4'   # jueves 8:00 a.m. Bogotá
   workflow_dispatch:
+    inputs:
+      intento:
+        description: Relanzamientos ya hechos por un 403 de Cine Colombia
+        type: number
+        default: 0
   # También cuando cambia el código que lee las salas, para probarlo en el
   # acto. El commit del bot solo toca cartelera/*.json: no se dispara a sí mismo.
   push:
@@ -56,7 +61,8 @@ jobs:
       - name: Leer las otras salas
         continue-on-error: true
         run: python scripts/salas.py
-      - run: node scripts/cartelera.mjs
+      - id: cineco
+        run: node scripts/cartelera.mjs
       - run: node --test lib/cartelera.test.mjs
       - name: Commit si cambió
         id: commit
@@ -79,3 +85,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run pages.yml --ref master
+      # Si Cine Colombia bloquea la IP de este runner, una corrida nueva suele caer
+      # en otra máquina. Tope: 2 relanzamientos.
+      - name: Relanzar si Cine Colombia falló
+        if: failure() && steps.cineco.outcome == 'failure' && (inputs.intento || 0) < 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run cartelera.yml --ref master -f intento=$(( ${{ inputs.intento || 0 }} + 1 ))
