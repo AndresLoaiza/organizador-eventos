@@ -49,6 +49,9 @@ jobs:
         run: |
           pip install -r scripts/requirements-salas.txt
           scrapling install
+          # scrapling install baja el Chromium de playwright, pero el fetcher lanza
+          # con patchright: sin esto, cuando las versiones se desalinean falta el binario.
+          patchright install chromium
       - run: python -m unittest scripts/test_salas.py
       - name: Leer las otras salas
         continue-on-error: true
