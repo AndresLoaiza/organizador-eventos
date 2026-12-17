@@ -1,204 +1,21 @@
 {
-  "leido": "2026-12-11",
+  "leido": "2026-12-17",
   "ventana_dias": 8,
   "cadenas": [
     {
       "nombre": "Procinal (Terminal del Sur)",
       "url": "https://www.procinal.com.co/ciudad/medellin",
-      "leida": "2026-12-11",
-      "estado": "Leída el 2026-12-11: 3 entradas leídas; 0 en idioma original.",
+      "leida": "2026-12-17",
+      "estado": "Leída el 2026-12-17: 3 entradas leídas; 0 en idioma original.",
       "peliculas": []
     },
     {
       "nombre": "Cinemark",
       "url": "https://www.cinemark.com.co/cartelera/medellin",
-      "leida": "2026-12-11",
-      "estado": "Leída el 2026-12-11: 14 películas en cartelera; 12 sedes con función en idioma original (todos los días que publica su web).",
+      "leida": "2026-12-17",
+      "estado": "Leída el 2026-12-17: 4 películas en cartelera; 4 sedes con función en idioma original (todos los días que publica su web).",
       "peliculas": [
         {
-          "titulo": "Juegos del hambre: Amanecer",
-          "original": "Juegos del hambre: Amanecer",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Acción"
-          ],
-          "duracion": 160,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/juegos-del-hambre-amanecer",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ace6268a1f5b47c5a23125c/common/juegos-del-hambre-amanecer-113722-1791995530790",
-          "funciones": [
-            "2026-12-11 13:50",
-            "2026-12-11 18:00",
-            "2026-12-11 21:50",
-            "2026-12-12 11:30",
-            "2026-12-12 16:00",
-            "2026-12-12 19:50",
-            "2026-12-13 11:30",
-            "2026-12-13 16:00",
-            "2026-12-13 19:50",
-            "2026-12-14 13:50",
-            "2026-12-14 18:00",
-            "2026-12-14 21:50",
-            "2026-12-15 20:00"
-          ]
-        },
-        {
-          "titulo": "La nueva focker",
-          "original": "La nueva focker",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Comedia"
-          ],
-          "duracion": 105,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/la-nueva-focker",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aeb5fdd1a61c44d8337457d/common/la-nueva-focker-114033-1793822046482",
-          "funciones": [
-            "2026-12-11 14:30",
-            "2026-12-11 20:10",
-            "2026-12-12 15:40",
-            "2026-12-12 20:40",
-            "2026-12-13 15:40",
-            "2026-12-13 20:40",
-            "2026-12-14 14:30",
-            "2026-12-14 20:10",
-            "2026-12-15 14:50",
-            "2026-12-15 21:20"
-          ]
-        },
-        {
-          "titulo": "La nueva focker",
-          "original": "La nueva focker",
-          "sede": "Cinemark Arkadia",
-          "anio": null,
-          "generos": [
-            "Comedia"
-          ],
-          "duracion": 105,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/la-nueva-focker",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aeb5fdd1a61c44d8337457d/common/la-nueva-focker-114033-1793822046482",
-          "funciones": [
-            "2026-12-14 21:00"
-          ]
-        },
-        {
-          "titulo": "Spider-Man Nuevo Día Ex",
-          "original": "Spider-Man Nuevo Día Ex",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Acción"
-          ],
-          "duracion": 150,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/spider-man-nuevo-dia-ex",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b101c29f2a228ddab94c234/common/spider-man-nuevo-dia-ex-114356-1796220253100",
-          "funciones": [
-            "2026-12-11 19:30",
-            "2026-12-12 16:20",
-            "2026-12-12 20:00",
-            "2026-12-13 16:20",
-            "2026-12-13 20:00",
-            "2026-12-14 19:30",
-            "2026-12-15 16:50",
-            "2026-12-15 20:40"
-          ]
-        },
-        {
-          "titulo": "Noche Sin Paz 2",
-          "original": "Noche Sin Paz 2",
-          "sede": "Cinemark Arkadia",
-          "anio": null,
-          "generos": [
-            "Comedia"
-          ],
-          "duracion": 110,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/noche-sin-paz-2",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6af4c110f414359188d63853/common/noche-sin-paz-2-114034-1796315187121",
-          "funciones": [
-            "2026-12-12 21:10",
-            "2026-12-13 21:10",
-            "2026-12-15 21:40"
-          ]
-        },
-        {
-          "titulo": "El Angel Guardian",
-          "original": "El Angel Guardian",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Acción"
-          ],
-          "duracion": 90,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/el-angel-guardian",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b087272b8d72ea3fb12dbfb/common/el-angel-guardian-113512-1795716181048",
-          "funciones": [
-            "2026-12-11 15:00",
-            "2026-12-11 21:10",
-            "2026-12-12 15:20",
-            "2026-12-12 21:00",
-            "2026-12-13 15:20",
-            "2026-12-13 21:00",
-            "2026-12-14 15:00",
-            "2026-12-14 21:10",
-            "2026-12-15 14:40",
-            "2026-12-15 20:10"
-          ]
-        },
-        {
-          "titulo": "Realmente Amor",
-          "original": "Realmente Amor",
-          "sede": "Cinemark Arkadia",
-          "anio": null,
-          "generos": [
-            "Comedia"
-          ],
-          "duracion": 135,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/realmente-amor-re",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b07674276a3982572bf033d/common/realmente-amor-re-114438-1795716143224",
-          "funciones": [
-            "2026-12-11 20:00",
-            "2026-12-12 22:00",
-            "2026-12-13 22:00",
-            "2026-12-14 20:00",
-            "2026-12-15 21:50"
-          ]
-        },
-        {
-          "titulo": "Realmente Amor",
-          "original": "Realmente Amor",
-          "sede": "Cinemark El Tesoro",
-          "anio": null,
-          "generos": [
-            "Comedia"
-          ],
-          "duracion": 135,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.cinemark.com.co/cartelera/medellin/realmente-amor-re",
-          "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b07674276a3982572bf033d/common/realmente-amor-re-114438-1795716143224",
-          "funciones": [
-            "2026-12-11 20:30",
-            "2026-12-12 21:20",
-            "2026-12-13 21:20",
-            "2026-12-14 20:30",
-            "2026-12-15 21:00"
-          ]
-        },
-        {
           "titulo": "Avengers: Doomsday",
           "original": "Avengers: Doomsday",
           "sede": "Cinemark Arkadia",
@@ -212,8 +29,11 @@
           "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday",
           "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9c182170f9cf96cc2bfbda/common/avengers-doomsday-109359-1790028565901",
           "funciones": [
-            "2026-12-16 00:20",
-            "2026-12-16 20:45"
+            "2026-12-17 20:45",
+            "2026-12-20 20:45",
+            "2026-12-21 20:45",
+            "2026-12-22 20:45",
+            "2026-12-23 20:45"
           ]
         },
         {
@@ -230,25 +50,61 @@
           "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday",
           "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9c182170f9cf96cc2bfbda/common/avengers-doomsday-109359-1790028565901",
           "funciones": [
-            "2026-12-16 00:05",
-            "2026-12-16 00:25",
-            "2026-12-16 00:45",
-            "2026-12-16 01:05",
-            "2026-12-16 01:25",
-            "2026-12-16 11:20",
-            "2026-12-16 12:10",
-            "2026-12-16 12:55",
-            "2026-12-16 15:00",
-            "2026-12-16 15:15",
-            "2026-12-16 15:30",
-            "2026-12-16 18:10",
-            "2026-12-16 18:50",
-            "2026-12-16 19:15",
-            "2026-12-16 19:25",
-            "2026-12-16 20:05",
-            "2026-12-16 20:45",
-            "2026-12-16 21:45",
-            "2026-12-16 22:25"
+            "2026-12-17 12:55",
+            "2026-12-17 13:35",
+            "2026-12-17 15:15",
+            "2026-12-17 17:10",
+            "2026-12-17 18:10",
+            "2026-12-17 18:50",
+            "2026-12-17 20:05",
+            "2026-12-17 20:45",
+            "2026-12-17 21:45",
+            "2026-12-17 22:25",
+            "2026-12-17 23:15",
+            "2026-12-20 10:00",
+            "2026-12-20 12:55",
+            "2026-12-20 13:35",
+            "2026-12-20 15:15",
+            "2026-12-20 17:10",
+            "2026-12-20 18:10",
+            "2026-12-20 18:50",
+            "2026-12-20 20:05",
+            "2026-12-20 20:45",
+            "2026-12-20 21:45",
+            "2026-12-20 22:25",
+            "2026-12-21 10:00",
+            "2026-12-21 12:55",
+            "2026-12-21 13:35",
+            "2026-12-21 15:15",
+            "2026-12-21 17:10",
+            "2026-12-21 18:10",
+            "2026-12-21 18:50",
+            "2026-12-21 20:05",
+            "2026-12-21 20:45",
+            "2026-12-21 21:45",
+            "2026-12-21 22:25",
+            "2026-12-22 10:00",
+            "2026-12-22 12:55",
+            "2026-12-22 13:35",
+            "2026-12-22 15:15",
+            "2026-12-22 17:10",
+            "2026-12-22 18:10",
+            "2026-12-22 18:50",
+            "2026-12-22 20:05",
+            "2026-12-22 20:45",
+            "2026-12-22 21:45",
+            "2026-12-22 22:25",
+            "2026-12-23 10:00",
+            "2026-12-23 12:55",
+            "2026-12-23 13:35",
+            "2026-12-23 15:15",
+            "2026-12-23 17:10",
+            "2026-12-23 18:10",
+            "2026-12-23 18:50",
+            "2026-12-23 20:05",
+            "2026-12-23 20:45",
+            "2026-12-23 21:45",
+            "2026-12-23 22:25"
           ]
         },
         {
@@ -265,12 +121,47 @@
           "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3",
           "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931",
           "funciones": [
+            "2026-12-17 14:15",
+            "2026-12-17 14:55",
+            "2026-12-17 17:50",
+            "2026-12-17 21:25",
+            "2026-12-17 22:05",
             "2026-12-18 10:40",
             "2026-12-18 14:15",
             "2026-12-18 14:55",
             "2026-12-18 17:50",
             "2026-12-18 21:25",
-            "2026-12-18 22:05"
+            "2026-12-18 22:05",
+            "2026-12-19 10:40",
+            "2026-12-19 14:15",
+            "2026-12-19 14:55",
+            "2026-12-19 17:50",
+            "2026-12-19 21:25",
+            "2026-12-19 22:05",
+            "2026-12-20 10:40",
+            "2026-12-20 14:15",
+            "2026-12-20 14:55",
+            "2026-12-20 17:50",
+            "2026-12-20 21:25",
+            "2026-12-20 22:05",
+            "2026-12-21 10:40",
+            "2026-12-21 14:15",
+            "2026-12-21 14:55",
+            "2026-12-21 17:50",
+            "2026-12-21 21:25",
+            "2026-12-21 22:05",
+            "2026-12-22 10:40",
+            "2026-12-22 14:15",
+            "2026-12-22 14:55",
+            "2026-12-22 17:50",
+            "2026-12-22 21:25",
+            "2026-12-22 22:05",
+            "2026-12-23 10:40",
+            "2026-12-23 14:15",
+            "2026-12-23 14:55",
+            "2026-12-23 17:50",
+            "2026-12-23 21:25",
+            "2026-12-23 22:05"
           ]
         },
         {
@@ -295,25 +186,9 @@
     {
       "nombre": "Colombo Americano",
       "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-      "leida": "2026-12-11",
-      "estado": "Leída el 2026-12-11: 7 películas con función en los próximos 8 días.",
+      "leida": "2026-12-17",
+      "estado": "Leída el 2026-12-17: 8 películas con función en los próximos 8 días.",
       "peliculas": [
-        {
-          "titulo": "Minotauro",
-          "original": "Minotauro",
-          "sede": "Colombo Americano, sala 1",
-          "anio": 2026,
-          "generos": [],
-          "duracion": 140,
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Poster_Minotauro_PaginaWeb-1.webp",
-          "funciones": [
-            "2026-12-11 14:00",
-            "2026-12-12 16:30"
-          ]
-        },
         {
           "titulo": "Josephine",
           "original": "Josephine",
@@ -326,23 +201,23 @@
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
           "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Josephine_Poster_35x50-scaled.jpg",
           "funciones": [
-            "2026-12-11 16:45",
-            "2026-12-12 19:00"
+            "2026-12-17 14:30"
           ]
         },
         {
-          "titulo": "La perra",
-          "original": "La perra",
+          "titulo": "Tierra de mi padre",
+          "original": "Tierra de mi padre",
           "sede": "Colombo Americano, sala 1",
           "anio": 2026,
           "generos": [],
-          "duracion": 112,
+          "duracion": 82,
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/LaPerraPosterColombialowres-scaled.jpg",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/FATHERLAND_ALT-ART_DIGI_2700x4000px_ES-LAT_OS_CINEPLEX_Cines-Ya-1-scaled.jpg",
           "funciones": [
-            "2026-12-11 19:00"
+            "2026-12-17 16:45",
+            "2026-12-18 14:00"
           ]
         },
         {
@@ -357,22 +232,38 @@
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
           "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_-1-scaled.jpg",
           "funciones": [
-            "2026-12-12 14:00"
+            "2026-12-17 18:30"
           ]
         },
         {
-          "titulo": "Las pesadillas del siervo",
-          "original": "Las pesadillas del siervo",
+          "titulo": "Minotauro",
+          "original": "Minotauro",
           "sede": "Colombo Americano, sala 1",
           "anio": 2026,
           "generos": [],
-          "duracion": 70,
+          "duracion": 140,
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/POSTER-lpds-14-10-26-scaled.jpg",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Poster_Minotauro_PaginaWeb-1.webp",
           "funciones": [
-            "2026-12-13 14:30"
+            "2026-12-18 15:45",
+            "2026-12-19 19:00"
+          ]
+        },
+        {
+          "titulo": "Resurrection",
+          "original": "Resurrection",
+          "sede": "Colombo Americano, sala 1",
+          "anio": 2025,
+          "generos": [],
+          "duracion": 160,
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/resurrection-685227398-large-1-1.jpg",
+          "funciones": [
+            "2026-12-18 18:30"
           ]
         },
         {
@@ -387,22 +278,38 @@
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
           "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/kota-574329089-large.jpg",
           "funciones": [
-            "2026-12-13 16:15"
+            "2026-12-19 17:00"
           ]
         },
         {
-          "titulo": "Wild Horse Nine",
-          "original": "Wild Horse Nine",
-          "sede": "Colombo Americano, sala 1",
+          "titulo": "La perra",
+          "original": "La perra",
+          "sede": "Colombo Americano, sala 2",
           "anio": 2026,
           "generos": [],
-          "duracion": 118,
+          "duracion": 112,
           "idioma": "el Colombo no lo publica",
           "idioma_confirmado": false,
           "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/wild_horse_nine-895746008-large.jpg",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/LaPerraPosterColombialowres-scaled.jpg",
           "funciones": [
-            "2026-12-13 18:30"
+            "2026-12-17 18:00",
+            "2026-12-19 15:00"
+          ]
+        },
+        {
+          "titulo": "Las pesadillas del siervo",
+          "original": "Las pesadillas del siervo",
+          "sede": "Colombo Americano, sala 2",
+          "anio": 2026,
+          "generos": [],
+          "duracion": 70,
+          "idioma": "el Colombo no lo publica",
+          "idioma_confirmado": false,
+          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
+          "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Poster_Laspesadillasdelsiervo.png.webp",
+          "funciones": [
+            "2026-12-18 18:00"
           ]
         }
       ]
@@ -410,8 +317,8 @@
     {
       "nombre": "MAMM (cine)",
       "url": "https://www.elmamm.org/cine/",
-      "leida": "2026-12-11",
-      "estado": "Leída el 2026-12-11: 19 fichas leídas; 11 con función en los próximos 8 días.",
+      "leida": "2026-12-17",
+      "estado": "Leída el 2026-12-17: 17 fichas leídas; 9 con función en los próximos 8 días.",
       "peliculas": [
         {
           "titulo": "Caballo salvaje nueve",
@@ -425,22 +332,8 @@
           "url": "https://www.elmamm.org/producto/47244/",
           "poster": "https://www.elmamm.org/content/uploads/2026/09/Fotograma_CaballoSalvaje.jpg",
           "funciones": [
-            "2026-12-13 18:00"
-          ]
-        },
-        {
-          "titulo": "Babystar",
-          "original": "Babystar",
-          "sede": "MAMM",
-          "anio": 2025,
-          "generos": [],
-          "duracion": 98,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/babystar/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma_Babystar.jpg",
-          "funciones": [
-            "2026-12-11 21:20"
+            "2026-12-17 14:00",
+            "2026-12-23 17:40"
           ]
         },
         {
@@ -455,8 +348,29 @@
           "url": "https://www.elmamm.org/producto/behemoth/",
           "poster": "https://www.elmamm.org/content/uploads/2026/12/Fotograma_Behemoth.jpg",
           "funciones": [
-            "2026-12-11 15:50",
-            "2026-12-13 20:20"
+            "2026-12-18 14:00",
+            "2026-12-19 18:25",
+            "2026-12-22 20:30"
+          ]
+        },
+        {
+          "titulo": "Dune: parte tres",
+          "original": "Dune: parte tres",
+          "sede": "MAMM",
+          "anio": 2026,
+          "generos": [],
+          "duracion": 151,
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "url": "https://www.elmamm.org/producto/dune-parte-tres/",
+          "poster": "https://www.elmamm.org/content/uploads/2026/12/Fotograma_DuneParte3.jpg",
+          "funciones": [
+            "2026-12-17 18:00",
+            "2026-12-18 20:30",
+            "2026-12-19 15:30",
+            "2026-12-20 12:30",
+            "2026-12-22 17:30",
+            "2026-12-23 20:00"
           ]
         },
         {
@@ -471,38 +385,8 @@
           "url": "https://www.elmamm.org/producto/josephine/",
           "poster": "https://www.elmamm.org/content/uploads/2026/11/Fotograma_Josephine.jpg",
           "funciones": [
-            "2026-12-12 18:00"
-          ]
-        },
-        {
-          "titulo": "La gallina Hen",
-          "original": "La gallina Hen",
-          "sede": "MAMM",
-          "anio": 2025,
-          "generos": [],
-          "duracion": 96,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/la-gallina-hen/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/11/Fotograma_Hen.jpg",
-          "funciones": [
-            "2026-12-16 19:00"
-          ]
-        },
-        {
-          "titulo": "La perra",
-          "original": "La perra",
-          "sede": "MAMM",
-          "anio": 2026,
-          "generos": [],
-          "duracion": 112,
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/la-perra/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/11/Fotograma_LaPerra.jpg",
-          "funciones": [
-            "2026-12-12 12:50",
-            "2026-12-16 21:00"
+            "2026-12-18 18:10",
+            "2026-12-19 13:10"
           ]
         },
         {
@@ -517,7 +401,7 @@
           "url": "https://www.elmamm.org/producto/las-pesadillas-del-siervo/",
           "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma_Laspesadillasdelsiervo.jpg",
           "funciones": [
-            "2026-12-11 14:15"
+            "2026-12-18 16:30"
           ]
         },
         {
@@ -532,7 +416,8 @@
           "url": "https://www.elmamm.org/producto/minotauro/",
           "poster": "https://www.elmamm.org/content/uploads/2026/09/Fotograma_Minotauro.jpg",
           "funciones": [
-            "2026-12-13 15:20"
+            "2026-12-19 20:50",
+            "2026-12-23 15:00"
           ]
         },
         {
@@ -547,22 +432,22 @@
           "url": "https://www.elmamm.org/producto/resurrection/",
           "poster": "https://www.elmamm.org/content/uploads/2026/08/Fotograma_Resurrection.jpeg",
           "funciones": [
-            "2026-12-12 15:00"
+            "2026-12-20 15:20"
           ]
         },
         {
-          "titulo": "Sensatez y sentimiento",
-          "original": "Sensatez y sentimiento",
+          "titulo": "Tierra de mi padre",
+          "original": "Tierra de mi padre",
           "sede": "MAMM",
           "anio": 2026,
           "generos": [],
-          "duracion": 132,
+          "duracion": 82,
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
-          "url": "https://www.elmamm.org/producto/sensatez-y-sentimiento/",
-          "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma_Sensatez.jpg",
+          "url": "https://www.elmamm.org/producto/tierra-de-mi-padre/",
+          "poster": "https://www.elmamm.org/content/uploads/2026/08/Fotograma_Tierrademipadre.jpeg",
           "funciones": [
-            "2026-12-13 12:50"
+            "2026-12-17 16:20"
           ]
         },
         {
@@ -577,7 +462,8 @@
           "url": "https://www.elmamm.org/producto/wildwood/",
           "poster": "https://www.elmamm.org/content/uploads/2026/10/Fotograma_Wildwood.jpg",
           "funciones": [
-            "2026-12-12 20:20"
+            "2026-12-17 20:50",
+            "2026-12-20 18:20"
           ]
         }
       ]
