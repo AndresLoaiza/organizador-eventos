@@ -1,140 +1,8 @@
 {
-  "verificado": "2026-12-17",
+  "verificado": "2026-12-24",
   "ciudad": "Medellín",
-  "nota": "Películas con función subtitulada o en idioma original en Medellín entre hoy y la próxima semana (ópera, ballet, teatro y documentales de arte: los próximos 120 días). Cine Colombia leída el 2026-12-17; las otras salas, el 2026-12-17. Cada botón abre la sala en vivo para ver horarios.",
+  "nota": "Películas con función subtitulada o en idioma original en Medellín entre hoy y la próxima semana (ópera, ballet, teatro y documentales de arte: los próximos 120 días). Cine Colombia leída el 2026-12-24; las otras salas, el 2026-12-24. Cada botón abre la sala en vivo para ver horarios.",
   "peliculas": [
-    {
-      "titulo": "Dune: Parte 3",
-      "original": "Dune: Part Three",
-      "slug": "dune-part-three",
-      "generos": [
-        "Acción",
-        "Aventura",
-        "Ciencia Ficción"
-      ],
-      "duracion": 166,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Molinos · Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/dune-part-three"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
-          ],
-          "funciones": [
-            "2026-12-17 14:15",
-            "2026-12-17 14:55",
-            "2026-12-17 17:50",
-            "2026-12-17 21:25",
-            "2026-12-17 22:05",
-            "2026-12-18 10:40",
-            "2026-12-18 14:15",
-            "2026-12-18 14:55",
-            "2026-12-18 17:50",
-            "2026-12-18 21:25",
-            "2026-12-18 22:05",
-            "2026-12-19 10:40",
-            "2026-12-19 14:15",
-            "2026-12-19 14:55",
-            "2026-12-19 17:50",
-            "2026-12-19 21:25",
-            "2026-12-19 22:05",
-            "2026-12-20 10:40",
-            "2026-12-20 14:15",
-            "2026-12-20 14:55",
-            "2026-12-20 17:50",
-            "2026-12-20 21:25",
-            "2026-12-20 22:05",
-            "2026-12-21 10:40",
-            "2026-12-21 14:15",
-            "2026-12-21 14:55",
-            "2026-12-21 17:50",
-            "2026-12-21 21:25",
-            "2026-12-21 22:05",
-            "2026-12-22 10:40",
-            "2026-12-22 14:15",
-            "2026-12-22 14:55",
-            "2026-12-22 17:50",
-            "2026-12-22 21:25",
-            "2026-12-22 22:05",
-            "2026-12-23 10:40",
-            "2026-12-23 14:15",
-            "2026-12-23 14:55",
-            "2026-12-23 17:50",
-            "2026-12-23 21:25",
-            "2026-12-23 22:05"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark Arkadia",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-21"
-          ],
-          "funciones": [
-            "2026-12-21 22:15"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-22",
-            "2026-12-23"
-          ],
-          "funciones": [
-            "2026-12-17 18:00",
-            "2026-12-18 20:30",
-            "2026-12-19 15:30",
-            "2026-12-20 12:30",
-            "2026-12-22 17:30",
-            "2026-12-23 20:00"
-          ],
-          "url": "https://www.elmamm.org/producto/dune-parte-tres/"
-        }
-      ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt31378509",
-        "nota": 8,
-        "votos": 12164
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
     {
       "titulo": "Avengers: Doomsday",
       "original": "Avengers: Doomsday",
@@ -153,36 +21,14 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
           ],
           "url": "https://www.cinecolombia.com/peliculas/avengers-doomsday"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark Arkadia",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-17",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
-          ],
-          "funciones": [
-            "2026-12-17 20:45",
-            "2026-12-20 20:45",
-            "2026-12-21 20:45",
-            "2026-12-22 20:45",
-            "2026-12-23 20:45"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
         },
         {
           "cadena": "Cinemark",
@@ -190,135 +36,130 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-17",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
+            "2026-12-25",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
           ],
           "funciones": [
-            "2026-12-17 12:55",
-            "2026-12-17 13:35",
-            "2026-12-17 15:15",
-            "2026-12-17 17:10",
-            "2026-12-17 18:10",
-            "2026-12-17 18:50",
-            "2026-12-17 20:05",
-            "2026-12-17 20:45",
-            "2026-12-17 21:45",
-            "2026-12-17 22:25",
-            "2026-12-17 23:15",
-            "2026-12-20 10:00",
-            "2026-12-20 12:55",
-            "2026-12-20 13:35",
-            "2026-12-20 15:15",
-            "2026-12-20 17:10",
-            "2026-12-20 18:10",
-            "2026-12-20 18:50",
-            "2026-12-20 20:05",
-            "2026-12-20 20:45",
-            "2026-12-20 21:45",
-            "2026-12-20 22:25",
-            "2026-12-21 10:00",
-            "2026-12-21 12:55",
-            "2026-12-21 13:35",
-            "2026-12-21 15:15",
-            "2026-12-21 17:10",
-            "2026-12-21 18:10",
-            "2026-12-21 18:50",
-            "2026-12-21 20:05",
-            "2026-12-21 20:45",
-            "2026-12-21 21:45",
-            "2026-12-21 22:25",
-            "2026-12-22 10:00",
-            "2026-12-22 12:55",
-            "2026-12-22 13:35",
-            "2026-12-22 15:15",
-            "2026-12-22 17:10",
-            "2026-12-22 18:10",
-            "2026-12-22 18:50",
-            "2026-12-22 20:05",
-            "2026-12-22 20:45",
-            "2026-12-22 21:45",
-            "2026-12-22 22:25",
-            "2026-12-23 10:00",
-            "2026-12-23 12:55",
-            "2026-12-23 13:35",
-            "2026-12-23 15:15",
-            "2026-12-23 17:10",
-            "2026-12-23 18:10",
-            "2026-12-23 18:50",
-            "2026-12-23 20:05",
-            "2026-12-23 20:45",
-            "2026-12-23 21:45",
-            "2026-12-23 22:25"
+            "2026-12-25 10:10",
+            "2026-12-25 12:05",
+            "2026-12-25 16:20",
+            "2026-12-25 18:10",
+            "2026-12-25 18:50",
+            "2026-12-25 20:30",
+            "2026-12-25 21:45",
+            "2026-12-28 10:10",
+            "2026-12-28 12:05",
+            "2026-12-28 16:20",
+            "2026-12-28 18:10",
+            "2026-12-28 18:50",
+            "2026-12-28 20:30",
+            "2026-12-28 21:45",
+            "2026-12-29 10:10",
+            "2026-12-29 11:30",
+            "2026-12-29 16:45",
+            "2026-12-29 18:10",
+            "2026-12-29 18:30",
+            "2026-12-29 20:30",
+            "2026-12-29 21:45",
+            "2026-12-30 10:10",
+            "2026-12-30 12:05",
+            "2026-12-30 16:20",
+            "2026-12-30 18:10",
+            "2026-12-30 18:50",
+            "2026-12-30 20:30",
+            "2026-12-30 21:45"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark Arkadia",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-28"
+          ],
+          "funciones": [
+            "2026-12-28 20:20"
           ],
           "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
         }
       ],
-      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9c182170f9cf96cc2bfbda/common/avengers-doomsday-109359-1790028565901"
-    },
-    {
-      "titulo": "Josephine",
-      "original": "Josephine",
-      "slug": "josephine",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-12-17"
-          ],
-          "funciones": [
-            "2026-12-17 14:30"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-18",
-            "2026-12-19"
-          ],
-          "funciones": [
-            "2026-12-18 18:10",
-            "2026-12-19 13:10"
-          ],
-          "url": "https://www.elmamm.org/producto/josephine/"
-        }
-      ],
-      "duracion": 121,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt32321285",
-        "nota": 8,
-        "votos": 2715
+        "id": "tt21357150",
+        "nota": 6.7,
+        "votos": 209228
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Las pesadillas del siervo",
-      "original": "Las pesadillas del siervo",
-      "slug": "las-pesadillas-del-siervo",
+      "titulo": "Dune: Parte 3",
+      "original": "Dune: Part Three",
+      "slug": "dune-part-three",
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Ciencia Ficción"
+      ],
+      "duracion": 166,
+      "alternativo": false,
       "donde": [
         {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 2",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
+          "cadena": "Cine Colombia",
+          "sede": "Molinos · Oviedo · Viva Envigado",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
           "fechas": [
-            "2026-12-18"
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/dune-part-three"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
           ],
           "funciones": [
-            "2026-12-18 18:00"
+            "2026-12-25 10:50",
+            "2026-12-25 11:30",
+            "2026-12-25 14:15",
+            "2026-12-25 15:05",
+            "2026-12-26 10:50",
+            "2026-12-26 11:30",
+            "2026-12-26 14:15",
+            "2026-12-26 15:05",
+            "2026-12-27 10:50",
+            "2026-12-27 11:30",
+            "2026-12-27 14:15",
+            "2026-12-27 15:05",
+            "2026-12-28 10:50",
+            "2026-12-28 11:30",
+            "2026-12-28 14:15",
+            "2026-12-28 15:05",
+            "2026-12-29 10:50",
+            "2026-12-29 14:15",
+            "2026-12-30 10:50",
+            "2026-12-30 11:30",
+            "2026-12-30 14:15",
+            "2026-12-30 15:05"
           ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+          "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3"
         },
         {
           "cadena": "MAMM (cine)",
@@ -326,194 +167,90 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-18"
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-29",
+            "2026-12-30"
           ],
           "funciones": [
-            "2026-12-18 16:30"
+            "2026-12-26 15:30",
+            "2026-12-27 18:00",
+            "2026-12-29 20:30",
+            "2026-12-30 14:30"
           ],
-          "url": "https://www.elmamm.org/producto/las-pesadillas-del-siervo/"
+          "url": "https://www.elmamm.org/producto/dune-parte-tres/"
         }
       ],
-      "duracion": 70,
-      "alternativo": false,
-      "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Poster_Laspesadillasdelsiervo.png.webp"
-    },
-    {
-      "titulo": "Minotauro",
-      "original": "Minotauro",
-      "slug": "minotauro",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-12-18",
-            "2026-12-19"
-          ],
-          "funciones": [
-            "2026-12-18 15:45",
-            "2026-12-19 19:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-19",
-            "2026-12-23"
-          ],
-          "funciones": [
-            "2026-12-19 20:50",
-            "2026-12-23 15:00"
-          ],
-          "url": "https://www.elmamm.org/producto/minotauro/"
-        }
-      ],
-      "duracion": 140,
-      "alternativo": false,
-      "poster": "https://www.colombomedellin.edu.co/wp-content/uploads/Poster_Minotauro_PaginaWeb-1.webp",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt32590866",
-        "nota": 7.9,
-        "votos": 8
-      }
-    },
-    {
-      "titulo": "Resurrection",
-      "original": "Resurrection",
-      "slug": "resurrection",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-12-18"
-          ],
-          "funciones": [
-            "2026-12-18 18:30"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-20"
-          ],
-          "funciones": [
-            "2026-12-20 15:20"
-          ],
-          "url": "https://www.elmamm.org/producto/resurrection/"
-        }
-      ],
-      "duracion": 160,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGQ2ODE0M2QtODUzMS00OGIyLTlmZWItZGMwM2E2MDg5YWUxXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt29002950",
-        "nota": 7.2,
-        "votos": 6360
+        "id": "tt31378509",
+        "nota": 7.8,
+        "votos": 88665
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZGQ2ODE0M2QtODUzMS00OGIyLTlmZWItZGMwM2E2MDg5YWUxXkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Tierra de mi padre",
-      "original": "Tierra de mi padre",
-      "slug": "tierra-de-mi-padre",
+      "titulo": "La La Land RE",
+      "original": "La La Land RE",
+      "slug": "la-la-land-re",
       "donde": [
         {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-12-17",
-            "2026-12-18"
-          ],
-          "funciones": [
-            "2026-12-17 16:45",
-            "2026-12-18 14:00"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
-        },
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
+          "cadena": "Cinemark",
+          "sede": "Cinemark Arkadia",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-17"
+            "2027-01-14",
+            "2027-01-15",
+            "2027-01-16",
+            "2027-01-17",
+            "2027-01-18",
+            "2027-01-19",
+            "2027-01-20"
           ],
           "funciones": [
-            "2026-12-17 16:20"
+            "2027-01-14 20:30",
+            "2027-01-15 20:30",
+            "2027-01-16 20:30",
+            "2027-01-17 20:30",
+            "2027-01-18 20:30",
+            "2027-01-19 20:30",
+            "2027-01-20 20:30"
           ],
-          "url": "https://www.elmamm.org/producto/tierra-de-mi-padre/"
-        }
-      ],
-      "duracion": 82,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt37304295",
-        "nota": 7.3,
-        "votos": 7346,
-        "dudoso": true
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Wildwood: El bosque salvaje",
-      "original": "Wildwood: El bosque salvaje",
-      "slug": "wildwood-el-bosque-salvaje",
-      "donde": [
-        {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
-          "fechas": [
-            "2026-12-17"
-          ],
-          "funciones": [
-            "2026-12-17 18:30"
-          ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+          "url": "https://www.cinemark.com.co/cartelera/medellin/la-la-land-re"
         },
         {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-17",
-            "2026-12-20"
+            "2027-01-14",
+            "2027-01-15",
+            "2027-01-16",
+            "2027-01-17",
+            "2027-01-18",
+            "2027-01-19",
+            "2027-01-20"
           ],
           "funciones": [
-            "2026-12-17 20:50",
-            "2026-12-20 18:20"
+            "2027-01-14 20:30",
+            "2027-01-15 20:30",
+            "2027-01-16 20:30",
+            "2027-01-17 20:30",
+            "2027-01-18 20:30",
+            "2027-01-19 20:30",
+            "2027-01-20 20:30"
           ],
-          "url": "https://www.elmamm.org/producto/wildwood/"
+          "url": "https://www.cinemark.com.co/cartelera/medellin/la-la-land-re"
         }
       ],
-      "duracion": 132,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt2056785",
-        "nota": 8.4,
-        "votos": 44736,
-        "dudoso": true
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg"
+      "generos": [
+        "Musical"
+      ],
+      "duracion": 130,
+      "alternativo": true,
+      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b16b72999b0eca04b8676b2/common/la-la-land-re-114575-1796824819630"
     },
     {
       "titulo": "¡Behemoth!",
@@ -526,14 +263,10 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-22"
+            "2026-12-27"
           ],
           "funciones": [
-            "2026-12-18 14:00",
-            "2026-12-19 18:25",
-            "2026-12-22 20:30"
+            "2026-12-27 15:30"
           ],
           "url": "https://www.elmamm.org/producto/behemoth/"
         }
@@ -544,9 +277,38 @@
       "imdb": {
         "id": "tt36415529",
         "nota": 7.2,
-        "votos": 5632
+        "votos": 6285
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Babystar",
+      "original": "Babystar",
+      "slug": "babystar",
+      "donde": [
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-27"
+          ],
+          "funciones": [
+            "2026-12-27 20:50"
+          ],
+          "url": "https://www.elmamm.org/producto/babystar/"
+        }
+      ],
+      "duracion": 98,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjQ0YjAzZGEtYjgyOC00ZTdhLWE1YTQtZWZhOGRjZjk4N2ZiXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt34998116",
+        "nota": 5.8,
+        "votos": 275
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMjQ0YjAzZGEtYjgyOC00ZTdhLWE1YTQtZWZhOGRjZjk4N2ZiXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE",
@@ -571,9 +333,9 @@
       ]
     },
     {
-      "titulo": "Caballo salvaje nueve",
-      "original": "Caballo salvaje nueve",
-      "slug": "caballo-salvaje-nueve",
+      "titulo": "Cómo limpiar una casa en 10 pasos fáciles",
+      "original": "Cómo limpiar una casa en 10 pasos fáciles",
+      "slug": "como-limpiar-una-casa-en-10-pasos-faciles",
       "donde": [
         {
           "cadena": "MAMM (cine)",
@@ -581,26 +343,24 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-17",
-            "2026-12-23"
+            "2026-12-27"
           ],
           "funciones": [
-            "2026-12-17 14:00",
-            "2026-12-23 17:40"
+            "2026-12-27 13:50"
           ],
-          "url": "https://www.elmamm.org/producto/47244/"
+          "url": "https://www.elmamm.org/producto/como-limpiar-una-casa-en-10-pasos-faciles/"
         }
       ],
-      "duracion": 118,
+      "duracion": 80,
       "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGYwMDk3MjgtMTgzYi00ZTIyLWEyNjUtOWRhYjM0ZjBjNTkyXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt15799564",
-        "nota": 8.1,
-        "votos": 36631,
+        "id": "tt38502620",
+        "nota": 7.4,
+        "votos": 21,
         "dudoso": true
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOGYwMDk3MjgtMTgzYi00ZTIyLWEyNjUtOWRhYjM0ZjBjNTkyXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "El Misántropo",
@@ -683,6 +443,82 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODI0N2I1MmEtNThlNi00OGM5LWFmYWMtNGZiOTk0MDg1OTEwXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
+      "titulo": "Josephine",
+      "original": "Josephine",
+      "slug": "josephine",
+      "donde": [
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-30"
+          ],
+          "funciones": [
+            "2026-12-30 20:30"
+          ],
+          "url": "https://www.elmamm.org/producto/josephine/"
+        }
+      ],
+      "duracion": 121,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt32321285",
+        "nota": 8,
+        "votos": 2867
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Jumanji 3",
+      "original": "Jumanji 3",
+      "slug": "jumanji-3",
+      "donde": [
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-25",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
+          ],
+          "funciones": [
+            "2026-12-25 10:00",
+            "2026-12-25 13:05",
+            "2026-12-25 13:50",
+            "2026-12-25 20:20",
+            "2026-12-25 21:55",
+            "2026-12-28 10:00",
+            "2026-12-28 13:05",
+            "2026-12-28 13:50",
+            "2026-12-28 20:20",
+            "2026-12-28 21:55",
+            "2026-12-29 10:00",
+            "2026-12-29 12:50",
+            "2026-12-29 19:40",
+            "2026-12-29 21:55",
+            "2026-12-30 10:00",
+            "2026-12-30 13:05",
+            "2026-12-30 13:50",
+            "2026-12-30 20:20",
+            "2026-12-30 21:55"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/jumanji-3"
+        }
+      ],
+      "generos": [
+        "Ciencia ficción"
+      ],
+      "duracion": 125,
+      "alternativo": false,
+      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b0046aa0924cd44a7ccc05b/common/jumanji-3-114135-1795185131978"
+    },
+    {
       "titulo": "Jumanji: En el Mundo Real",
       "original": "Jumanji: Open World",
       "slug": "jumanji-open-world",
@@ -696,7 +532,7 @@
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Oviedo · Santafe Medellin · Unicentro Medellin · Vizcaya",
+          "sede": "Molinos · Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
@@ -790,17 +626,17 @@
       "slug": "la-gallina-hen",
       "donde": [
         {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 1",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
           "fechas": [
-            "2026-12-19"
+            "2026-12-26"
           ],
           "funciones": [
-            "2026-12-19 17:00"
+            "2026-12-26 21:00"
           ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+          "url": "https://www.elmamm.org/producto/la-gallina-hen/"
         }
       ],
       "duracion": 96,
@@ -809,10 +645,40 @@
       "imdb": {
         "id": "tt29283995",
         "nota": 6.9,
-        "votos": 2375,
+        "votos": 2470,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMTFhOWExMzAtYWEzNi00MWM3LTk5NmItNDI4MGNjMDA4ZTRhXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "La La Land: Ciudad De Sueños",
+      "original": "La La Land",
+      "slug": "la-la-land",
+      "generos": [
+        "Comedia",
+        "Drama",
+        "Musical"
+      ],
+      "duracion": 128,
+      "alternativo": true,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Oviedo · Viva Envigado",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-14",
+            "2027-01-15",
+            "2027-01-16",
+            "2027-01-17",
+            "2027-01-18",
+            "2027-01-19",
+            "2027-01-20"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/la-la-land"
+        }
+      ]
     },
     {
       "titulo": "La perra",
@@ -820,19 +686,17 @@
       "slug": "la-perra",
       "donde": [
         {
-          "cadena": "Colombo Americano",
-          "sede": "Colombo Americano, sala 2",
-          "idioma": "el Colombo no lo publica",
-          "idioma_confirmado": false,
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
           "fechas": [
-            "2026-12-17",
-            "2026-12-19"
+            "2026-12-29"
           ],
           "funciones": [
-            "2026-12-17 18:00",
-            "2026-12-19 15:00"
+            "2026-12-29 18:15"
           ],
-          "url": "https://www.colombomedellin.edu.co/programacion-por-salas/"
+          "url": "https://www.elmamm.org/producto/la-perra/"
         }
       ],
       "duracion": 112,
@@ -841,7 +705,7 @@
       "imdb": {
         "id": "tt38468551",
         "nota": 5.9,
-        "votos": 110
+        "votos": 112
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BYjc0MzRiMGEtZWY4Yy00NTUxLThlZTEtMWFmNDRlM2UxYWUwXkEyXkFqcGc@._V1_UX192_.jpg"
     },
@@ -872,43 +736,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZWJkNjg2N2YtYjMzMS00MTQ2LWE1ZjEtOWE1MjkzYmRkZDNmXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha",
-      "original": "The Hunger Games: Sunrise on the Reaping",
-      "slug": "the-hunger-games-sunrise-on-the-reaping",
-      "generos": [
-        "Acción",
-        "Fantasía",
-        "Aventura"
-      ],
-      "duracion": 158,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Oviedo · Viva Envigado",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/the-hunger-games-sunrise-on-the-reaping"
-        }
-      ],
-      "imdb": {
-        "id": "tt32558705",
-        "nota": 7.4,
-        "votos": 69252
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_UX192_.jpg",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
       "titulo": "Manon",
       "original": "Manon",
       "slug": "manon",
@@ -931,6 +758,34 @@
       ],
       "poster_imdb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/FarrarAsManon.jpg/330px-FarrarAsManon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/FarrarAsManon.jpg/330px-FarrarAsManon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "titulo": "Minotauro",
+      "original": "Minotauro",
+      "slug": "minotauro",
+      "donde": [
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-26"
+          ],
+          "funciones": [
+            "2026-12-26 12:50"
+          ],
+          "url": "https://www.elmamm.org/producto/minotauro/"
+        }
+      ],
+      "duracion": 140,
+      "alternativo": false,
+      "poster": "https://www.elmamm.org/content/uploads/2026/09/Fotograma_Minotauro.jpg",
+      "imdb": {
+        "id": "tt32590866",
+        "nota": 7.9,
+        "votos": 8
+      }
     },
     {
       "titulo": "Notre-Dame de Paris",
@@ -984,6 +839,29 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMThmMzhjMjgtMGQxOC00MmE5LWI4MGYtMDExZDhjZWU0YTVmXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
+      "titulo": "Resurrección",
+      "original": "Resurrección",
+      "slug": "resurreccion",
+      "donde": [
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-30"
+          ],
+          "funciones": [
+            "2026-12-30 17:30"
+          ],
+          "url": "https://www.elmamm.org/producto/resurrection/"
+        }
+      ],
+      "duracion": 159,
+      "alternativo": false,
+      "poster": "https://www.elmamm.org/content/uploads/2026/08/Fotograma_Resurrection.jpeg"
+    },
+    {
       "titulo": "Silent Night",
       "original": "Silent Night",
       "slug": "silent-night",
@@ -1021,13 +899,12 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
           ],
           "url": "https://www.cinecolombia.com/peliculas/juste-une-illusion"
         }
@@ -1035,7 +912,7 @@
       "imdb": {
         "id": "tt36842933",
         "nota": 7.2,
-        "votos": 2877,
+        "votos": 2976,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2Q0NGI3MDYtYmY1Mi00ZGFhLTk0YTYtZGZmOGVjM2ViNTZlXkEyXkFqcGc@._V1_UX192_.jpg",
@@ -1066,34 +943,65 @@
       ],
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2M5NzM3NWEtMDgyOC00ODQyLWI5MTctZGRiNWRmNjRmNjk4XkEyXkFqcGc@._V1_UX192_.jpg",
       "poster": "https://m.media-amazon.com/images/M/MV5BY2M5NzM3NWEtMDgyOC00ODQyLWI5MTctZGRiNWRmNjRmNjk4XkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Wildwood",
+      "original": "Wildwood",
+      "slug": "wildwood",
+      "donde": [
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2026-12-26",
+            "2026-12-29"
+          ],
+          "funciones": [
+            "2026-12-26 18:30",
+            "2026-12-29 15:40"
+          ],
+          "url": "https://www.elmamm.org/producto/wildwood/"
+        }
+      ],
+      "duracion": 132,
+      "alternativo": false,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt2056785",
+        "nota": 8.4,
+        "votos": 48874
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg"
     }
   ],
   "cadenas": [
     {
       "nombre": "Cine Colombia",
       "url": "https://www.cinecolombia.com/cartelera/medellin",
-      "estado": "Leída el 2026-12-17 desde su API, en las 6 sedes de Medellín."
+      "estado": "Leída el 2026-12-24 desde su API, en las 6 sedes de Medellín."
     },
     {
       "nombre": "Procinal (Terminal del Sur)",
       "url": "https://www.procinal.com.co/ciudad/medellin",
-      "estado": "Leída el 2026-12-17: 3 entradas leídas; 0 en idioma original."
+      "estado": "Leída el 2026-12-24: 0 entradas leídas; 0 en idioma original."
     },
     {
       "nombre": "Cinemark",
       "url": "https://www.cinemark.com.co/cartelera/medellin",
-      "estado": "Leída el 2026-12-17: 4 películas en cartelera; 4 sedes con función en idioma original (todos los días que publica su web)."
+      "estado": "Leída el 2026-12-24: 7 películas en cartelera; 6 sedes con función en idioma original (todos los días que publica su web)."
     },
     {
       "nombre": "Colombo Americano",
       "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-      "estado": "Leída el 2026-12-17: 8 películas con función en los próximos 8 días."
+      "estado": "Leída el 2026-12-24: 0 películas con función en los próximos 8 días."
     },
     {
       "nombre": "MAMM (cine)",
       "url": "https://www.elmamm.org/cine/",
-      "estado": "Leída el 2026-12-17: 17 fichas leídas; 9 con función en los próximos 8 días."
+      "estado": "Leída el 2026-12-24: 18 fichas leídas; 10 con función en los próximos 8 días."
     }
   ],
-  "imdb_leido": "2026-12-17"
+  "imdb_leido": "2026-12-24"
 }
