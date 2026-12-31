@@ -1,100 +1,8 @@
 {
-  "verificado": "2026-12-24",
+  "verificado": "2026-12-31",
   "ciudad": "Medellín",
-  "nota": "Películas con función subtitulada o en idioma original en Medellín entre hoy y la próxima semana (ópera, ballet, teatro y documentales de arte: los próximos 120 días). Cine Colombia leída el 2026-12-24; las otras salas, el 2026-12-24. Cada botón abre la sala en vivo para ver horarios.",
+  "nota": "Películas con función subtitulada o en idioma original en Medellín entre hoy y la próxima semana (ópera, ballet, teatro y documentales de arte: los próximos 120 días). Cine Colombia leída el 2026-12-31; las otras salas, el 2026-12-31. Cada botón abre la sala en vivo para ver horarios.",
   "peliculas": [
-    {
-      "titulo": "Avengers: Doomsday",
-      "original": "Avengers: Doomsday",
-      "slug": "avengers-doomsday",
-      "generos": [
-        "Acción",
-        "Fantasía",
-        "Aventura"
-      ],
-      "duracion": 151,
-      "alternativo": false,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Molinos · Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/avengers-doomsday"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-25",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
-          ],
-          "funciones": [
-            "2026-12-25 10:10",
-            "2026-12-25 12:05",
-            "2026-12-25 16:20",
-            "2026-12-25 18:10",
-            "2026-12-25 18:50",
-            "2026-12-25 20:30",
-            "2026-12-25 21:45",
-            "2026-12-28 10:10",
-            "2026-12-28 12:05",
-            "2026-12-28 16:20",
-            "2026-12-28 18:10",
-            "2026-12-28 18:50",
-            "2026-12-28 20:30",
-            "2026-12-28 21:45",
-            "2026-12-29 10:10",
-            "2026-12-29 11:30",
-            "2026-12-29 16:45",
-            "2026-12-29 18:10",
-            "2026-12-29 18:30",
-            "2026-12-29 20:30",
-            "2026-12-29 21:45",
-            "2026-12-30 10:10",
-            "2026-12-30 12:05",
-            "2026-12-30 16:20",
-            "2026-12-30 18:10",
-            "2026-12-30 18:50",
-            "2026-12-30 20:30",
-            "2026-12-30 21:45"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
-        },
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark Arkadia",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-28"
-          ],
-          "funciones": [
-            "2026-12-28 20:20"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
-        }
-      ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt21357150",
-        "nota": 6.7,
-        "votos": 209228
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
     {
       "titulo": "Dune: Parte 3",
       "original": "Dune: Part Three",
@@ -109,16 +17,16 @@
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Molinos · Oviedo · Viva Envigado",
+          "sede": "Oviedo · Viva Envigado",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
           ],
           "url": "https://www.cinecolombia.com/peliculas/dune-part-three"
         },
@@ -128,36 +36,46 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-06"
           ],
           "funciones": [
-            "2026-12-25 10:50",
-            "2026-12-25 11:30",
-            "2026-12-25 14:15",
-            "2026-12-25 15:05",
-            "2026-12-26 10:50",
-            "2026-12-26 11:30",
-            "2026-12-26 14:15",
-            "2026-12-26 15:05",
-            "2026-12-27 10:50",
-            "2026-12-27 11:30",
-            "2026-12-27 14:15",
-            "2026-12-27 15:05",
-            "2026-12-28 10:50",
-            "2026-12-28 11:30",
-            "2026-12-28 14:15",
-            "2026-12-28 15:05",
-            "2026-12-29 10:50",
-            "2026-12-29 14:15",
-            "2026-12-30 10:50",
-            "2026-12-30 11:30",
-            "2026-12-30 14:15",
-            "2026-12-30 15:05"
+            "2027-01-01 10:50",
+            "2027-01-01 11:30",
+            "2027-01-01 14:15",
+            "2027-01-01 15:05",
+            "2027-01-02 10:50",
+            "2027-01-02 11:30",
+            "2027-01-02 14:15",
+            "2027-01-02 15:05",
+            "2027-01-03 10:50",
+            "2027-01-03 11:30",
+            "2027-01-03 14:15",
+            "2027-01-03 15:05",
+            "2027-01-04 10:50",
+            "2027-01-04 11:30",
+            "2027-01-04 14:15",
+            "2027-01-04 15:05",
+            "2027-01-06 10:50",
+            "2027-01-06 11:30",
+            "2027-01-06 14:15",
+            "2027-01-06 15:05"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark Arkadia",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-04"
+          ],
+          "funciones": [
+            "2027-01-04 21:00"
           ],
           "url": "https://www.cinemark.com.co/cartelera/medellin/duna-parte-3"
         },
@@ -167,16 +85,14 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-29",
-            "2026-12-30"
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-06"
           ],
           "funciones": [
-            "2026-12-26 15:30",
-            "2026-12-27 18:00",
-            "2026-12-29 20:30",
-            "2026-12-30 14:30"
+            "2027-01-02 20:50",
+            "2027-01-03 13:10",
+            "2027-01-06 17:10"
           ],
           "url": "https://www.elmamm.org/producto/dune-parte-tres/"
         }
@@ -184,10 +100,264 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
         "id": "tt31378509",
-        "nota": 7.8,
-        "votos": 88665
+        "nota": 7.7,
+        "votos": 139349
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Avengers: Doomsday",
+      "original": "Avengers: Doomsday",
+      "slug": "avengers-doomsday",
+      "generos": [
+        "Acción",
+        "Fantasía",
+        "Aventura"
+      ],
+      "duracion": 151,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/avengers-doomsday"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-01",
+            "2027-01-04",
+            "2027-01-06"
+          ],
+          "funciones": [
+            "2027-01-01 10:10",
+            "2027-01-01 12:05",
+            "2027-01-01 17:55",
+            "2027-01-01 18:50",
+            "2027-01-01 20:30",
+            "2027-01-01 21:20",
+            "2027-01-04 10:10",
+            "2027-01-04 12:05",
+            "2027-01-04 17:55",
+            "2027-01-04 18:50",
+            "2027-01-04 20:30",
+            "2027-01-04 21:20",
+            "2027-01-06 10:10",
+            "2027-01-06 12:05",
+            "2027-01-06 17:55",
+            "2027-01-06 18:50",
+            "2027-01-06 20:30",
+            "2027-01-06 21:20"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark Arkadia",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-04"
+          ],
+          "funciones": [
+            "2027-01-04 20:20"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/avengers-doomsday"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt21357150",
+        "nota": 6.6,
+        "votos": 275720
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Artificial",
+      "original": "Artificial",
+      "slug": "artificial",
+      "generos": [
+        "Comedia",
+        "Drama",
+        "Biografía"
+      ],
+      "duracion": 140,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Oviedo · Viva Envigado · Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-01-25",
+            "2027-01-26",
+            "2027-01-27"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/artificial"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-01-25",
+            "2027-01-26",
+            "2027-01-27"
+          ],
+          "funciones": [
+            "2027-01-21 21:10",
+            "2027-01-22 21:10",
+            "2027-01-23 21:10",
+            "2027-01-24 21:10",
+            "2027-01-25 21:10",
+            "2027-01-26 21:10",
+            "2027-01-27 21:10"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/artificial"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGQ5ZWY2NTctNzc4ZS00NjEwLTg3ODQtNzRmOGI4MjA5MWVkXkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt37171180",
+        "nota": 7.3,
+        "votos": 1130
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOGQ5ZWY2NTctNzc4ZS00NjEwLTg3ODQtNzRmOGI4MjA5MWVkXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Cobarde",
+      "original": "Coward",
+      "slug": "coward",
+      "generos": [
+        "Drama"
+      ],
+      "duracion": 120,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Viva Envigado · Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/coward"
+        },
+        {
+          "cadena": "MAMM (cine)",
+          "sede": "MAMM",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-05",
+            "2027-01-06"
+          ],
+          "funciones": [
+            "2027-01-02 18:30",
+            "2027-01-03 16:00",
+            "2027-01-05 18:00",
+            "2027-01-06 20:00"
+          ],
+          "url": "https://www.elmamm.org/producto/cobarde/"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BODZiNjNmNWMtNTIxNy00OTcwLThjYjQtMTQ1ZmVmZTgyODU5XkEyXkFqcGc@._V1_UX192_.jpg",
+      "imdb": {
+        "id": "tt39328391",
+        "nota": 7.4,
+        "votos": 2860
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BODZiNjNmNWMtNTIxNy00OTcwLThjYjQtMTQ1ZmVmZTgyODU5XkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
+      "titulo": "Jumanji 3",
+      "original": "Jumanji 3",
+      "slug": "jumanji-3",
+      "donde": [
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark El Tesoro",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-01",
+            "2027-01-04",
+            "2027-01-06"
+          ],
+          "funciones": [
+            "2027-01-01 10:00",
+            "2027-01-01 12:55",
+            "2027-01-01 13:55",
+            "2027-01-01 20:15",
+            "2027-01-01 20:45",
+            "2027-01-01 22:00",
+            "2027-01-04 10:00",
+            "2027-01-04 12:55",
+            "2027-01-04 13:55",
+            "2027-01-04 20:15",
+            "2027-01-04 20:45",
+            "2027-01-04 22:00",
+            "2027-01-06 10:00",
+            "2027-01-06 12:55",
+            "2027-01-06 13:55",
+            "2027-01-06 20:15",
+            "2027-01-06 20:45",
+            "2027-01-06 22:00"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/jumanji-3"
+        },
+        {
+          "cadena": "Cinemark",
+          "sede": "Cinemark Arkadia",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-04"
+          ],
+          "funciones": [
+            "2027-01-04 22:00"
+          ],
+          "url": "https://www.cinemark.com.co/cartelera/medellin/jumanji-3"
+        }
+      ],
+      "generos": [
+        "Ciencia ficción"
+      ],
+      "duracion": 125,
+      "alternativo": false,
+      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b0046aa0924cd44a7ccc05b/common/jumanji-3-114135-1795185131978"
     },
     {
       "titulo": "La La Land RE",
@@ -263,10 +433,12 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-27"
+            "2027-01-03",
+            "2027-01-05"
           ],
           "funciones": [
-            "2026-12-27 15:30"
+            "2027-01-03 18:20",
+            "2027-01-05 20:20"
           ],
           "url": "https://www.elmamm.org/producto/behemoth/"
         }
@@ -277,14 +449,14 @@
       "imdb": {
         "id": "tt36415529",
         "nota": 7.2,
-        "votos": 6285
+        "votos": 6729
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Babystar",
-      "original": "Babystar",
-      "slug": "babystar",
+      "titulo": "Caballo salvaje nueve",
+      "original": "Caballo salvaje nueve",
+      "slug": "caballo-salvaje-nueve",
       "donde": [
         {
           "cadena": "MAMM (cine)",
@@ -292,75 +464,24 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-27"
+            "2027-01-03"
           ],
           "funciones": [
-            "2026-12-27 20:50"
+            "2027-01-03 20:45"
           ],
-          "url": "https://www.elmamm.org/producto/babystar/"
+          "url": "https://www.elmamm.org/producto/47244/"
         }
       ],
-      "duracion": 98,
+      "duracion": 118,
       "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjQ0YjAzZGEtYjgyOC00ZTdhLWE1YTQtZWZhOGRjZjk4N2ZiXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
-        "id": "tt34998116",
-        "nota": 5.8,
-        "votos": 275
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMjQ0YjAzZGEtYjgyOC00ZTdhLWE1YTQtZWZhOGRjZjk4N2ZiXkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE",
-      "original": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE",
-      "slug": "bts-world-tour-arirang-in-jakarta-live",
-      "generos": [
-        "Concierto"
-      ],
-      "duracion": 195,
-      "alternativo": true,
-      "donde": [
-        {
-          "cadena": "Cine Colombia",
-          "sede": "Molinos · Viva Envigado",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-29"
-          ],
-          "url": "https://www.cinecolombia.com/peliculas/bts-world-tour-arirang-in-jakarta-live"
-        }
-      ]
-    },
-    {
-      "titulo": "Cómo limpiar una casa en 10 pasos fáciles",
-      "original": "Cómo limpiar una casa en 10 pasos fáciles",
-      "slug": "como-limpiar-una-casa-en-10-pasos-faciles",
-      "donde": [
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-27"
-          ],
-          "funciones": [
-            "2026-12-27 13:50"
-          ],
-          "url": "https://www.elmamm.org/producto/como-limpiar-una-casa-en-10-pasos-faciles/"
-        }
-      ],
-      "duracion": 80,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BOGYwMDk3MjgtMTgzYi00ZTIyLWEyNjUtOWRhYjM0ZjBjNTkyXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt38502620",
-        "nota": 7.4,
-        "votos": 21,
+        "id": "tt15799564",
+        "nota": 8.1,
+        "votos": 39721,
         "dudoso": true
       },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOGYwMDk3MjgtMTgzYi00ZTIyLWEyNjUtOWRhYjM0ZjBjNTkyXkEyXkFqcGc@._V1_UX192_.jpg"
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "El Misántropo",
@@ -453,10 +574,10 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-30"
+            "2027-01-02"
           ],
           "funciones": [
-            "2026-12-30 20:30"
+            "2027-01-02 16:00"
           ],
           "url": "https://www.elmamm.org/producto/josephine/"
         }
@@ -467,56 +588,9 @@
       "imdb": {
         "id": "tt32321285",
         "nota": 8,
-        "votos": 2867
+        "votos": 2998
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BNmJhNWQ1NWUtMDhkMi00NmIxLTk5ZGItY2JkOTQ3NTE0OWY3XkEyXkFqcGc@._V1_UX192_.jpg"
-    },
-    {
-      "titulo": "Jumanji 3",
-      "original": "Jumanji 3",
-      "slug": "jumanji-3",
-      "donde": [
-        {
-          "cadena": "Cinemark",
-          "sede": "Cinemark El Tesoro",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-25",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
-          ],
-          "funciones": [
-            "2026-12-25 10:00",
-            "2026-12-25 13:05",
-            "2026-12-25 13:50",
-            "2026-12-25 20:20",
-            "2026-12-25 21:55",
-            "2026-12-28 10:00",
-            "2026-12-28 13:05",
-            "2026-12-28 13:50",
-            "2026-12-28 20:20",
-            "2026-12-28 21:55",
-            "2026-12-29 10:00",
-            "2026-12-29 12:50",
-            "2026-12-29 19:40",
-            "2026-12-29 21:55",
-            "2026-12-30 10:00",
-            "2026-12-30 13:05",
-            "2026-12-30 13:50",
-            "2026-12-30 20:20",
-            "2026-12-30 21:55"
-          ],
-          "url": "https://www.cinemark.com.co/cartelera/medellin/jumanji-3"
-        }
-      ],
-      "generos": [
-        "Ciencia ficción"
-      ],
-      "duracion": 125,
-      "alternativo": false,
-      "poster": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b0046aa0924cd44a7ccc05b/common/jumanji-3-114135-1795185131978"
     },
     {
       "titulo": "Jumanji: En el Mundo Real",
@@ -532,20 +606,27 @@
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Molinos · Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
+          "sede": "Oviedo · Santafe Medellin · Unicentro Medellin · Viva Envigado · Vizcaya",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
           ],
           "url": "https://www.cinecolombia.com/peliculas/jumanji-open-world"
         }
-      ]
+      ],
+      "imdb": {
+        "id": "tt26735127",
+        "nota": 6.2,
+        "votos": 8933
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "La Audiencia",
@@ -597,6 +678,34 @@
       "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/La-bayadere-kingdom-of-the-shades-1900.jpg/330px-La-bayadere-kingdom-of-the-shades-1900.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "titulo": "La Escapadita de Mamá",
+      "original": "La Escapadita de Mamá",
+      "slug": "la-escapadita-de-mama",
+      "generos": [
+        "Comedia"
+      ],
+      "duracion": 82,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Molinos",
+          "idioma": "Español (original)",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-07",
+            "2027-01-08",
+            "2027-01-09",
+            "2027-01-10",
+            "2027-01-11",
+            "2027-01-12",
+            "2027-01-13"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/la-escapadita-de-mama"
+        }
+      ]
+    },
+    {
       "titulo": "La Fanciulla del West",
       "original": "La Fanciulla del West",
       "slug": "la-fanciulla-del-west",
@@ -619,36 +728,6 @@
       ],
       "poster_imdb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Emmy_Destinn_as_Minnie.jpg/330px-Emmy_Destinn_as_Minnie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Emmy_Destinn_as_Minnie.jpg/330px-Emmy_Destinn_as_Minnie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "titulo": "La gallina Hen",
-      "original": "La gallina Hen",
-      "slug": "la-gallina-hen",
-      "donde": [
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-26"
-          ],
-          "funciones": [
-            "2026-12-26 21:00"
-          ],
-          "url": "https://www.elmamm.org/producto/la-gallina-hen/"
-        }
-      ],
-      "duracion": 96,
-      "alternativo": false,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTFhOWExMzAtYWEzNi00MWM3LTk5NmItNDI4MGNjMDA4ZTRhXkEyXkFqcGc@._V1_UX192_.jpg",
-      "imdb": {
-        "id": "tt29283995",
-        "nota": 6.9,
-        "votos": 2470,
-        "dudoso": true
-      },
-      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMTFhOWExMzAtYWEzNi00MWM3LTk5NmItNDI4MGNjMDA4ZTRhXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
       "titulo": "La La Land: Ciudad De Sueños",
@@ -691,10 +770,10 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-29"
+            "2027-01-06"
           ],
           "funciones": [
-            "2026-12-29 18:15"
+            "2027-01-06 15:00"
           ],
           "url": "https://www.elmamm.org/producto/la-perra/"
         }
@@ -736,6 +815,41 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZWJkNjg2N2YtYjMzMS00MTQ2LWE1ZjEtOWE1MjkzYmRkZDNmXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
+      "titulo": "Maestros del Crimen",
+      "original": "A Talent For Murder",
+      "slug": "a-talent-for-murder",
+      "generos": [
+        "Crimen",
+        "Drama"
+      ],
+      "duracion": 106,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Oviedo · Viva Envigado · Vizcaya",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/a-talent-for-murder"
+        }
+      ],
+      "imdb": {
+        "id": "tt14129116",
+        "nota": 6.2,
+        "votos": 4805
+      },
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BOWI2M2I1OTItMWYwMC00N2I0LWFkMDUtNjZhNWZmYmQ0MzI1XkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOWI2M2I1OTItMWYwMC00N2I0LWFkMDUtNjZhNWZmYmQ0MzI1XkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
       "titulo": "Manon",
       "original": "Manon",
       "slug": "manon",
@@ -770,10 +884,10 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-26"
+            "2027-01-05"
           ],
           "funciones": [
-            "2026-12-26 12:50"
+            "2027-01-05 15:20"
           ],
           "url": "https://www.elmamm.org/producto/minotauro/"
         }
@@ -811,6 +925,30 @@
       ]
     },
     {
+      "titulo": "Otello",
+      "original": "Otello",
+      "slug": "otello",
+      "generos": [
+        "Ópera"
+      ],
+      "duracion": 200,
+      "alternativo": true,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Santafe Medellin · Viva Envigado",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-04-24"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/otello"
+        }
+      ],
+      "poster_imdb": "https://m.media-amazon.com/images/M/MV5BMGU5Yjk1OTEtZTQxMS00ODU2LTg1ZDEtMjdiOTUwNDY2ZjZkXkEyXkFqcGc@._V1_UX192_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMGU5Yjk1OTEtZTQxMS00ODU2LTg1ZDEtMjdiOTUwNDY2ZjZkXkEyXkFqcGc@._V1_UX192_.jpg"
+    },
+    {
       "titulo": "Renoir & Love",
       "original": "Renoir & Love",
       "slug": "renoir-love",
@@ -839,29 +977,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMThmMzhjMjgtMGQxOC00MmE5LWI4MGYtMDExZDhjZWU0YTVmXkEyXkFqcGc@._V1_UX192_.jpg"
     },
     {
-      "titulo": "Resurrección",
-      "original": "Resurrección",
-      "slug": "resurreccion",
-      "donde": [
-        {
-          "cadena": "MAMM (cine)",
-          "sede": "MAMM",
-          "idioma": "Subtitulada",
-          "idioma_confirmado": true,
-          "fechas": [
-            "2026-12-30"
-          ],
-          "funciones": [
-            "2026-12-30 17:30"
-          ],
-          "url": "https://www.elmamm.org/producto/resurrection/"
-        }
-      ],
-      "duracion": 159,
-      "alternativo": false,
-      "poster": "https://www.elmamm.org/content/uploads/2026/08/Fotograma_Resurrection.jpeg"
-    },
-    {
       "titulo": "Silent Night",
       "original": "Silent Night",
       "slug": "silent-night",
@@ -884,6 +999,32 @@
       ]
     },
     {
+      "titulo": "Submarinitos: Viaje al fin del mundo",
+      "original": "Happy Little Submarines: Adventure Island",
+      "slug": "happy-little-submarines-adventure-island",
+      "generos": [
+        "Animación"
+      ],
+      "duracion": 86,
+      "alternativo": false,
+      "donde": [
+        {
+          "cadena": "Cine Colombia",
+          "sede": "Unicentro Medellin",
+          "idioma": "Subtitulada",
+          "idioma_confirmado": true,
+          "fechas": [
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
+          ],
+          "url": "https://www.cinecolombia.com/peliculas/happy-little-submarines-adventure-island"
+        }
+      ]
+    },
+    {
       "titulo": "Tiempos de Ilusión",
       "original": "Juste Une Illusion",
       "slug": "juste-une-illusion",
@@ -895,16 +1036,16 @@
       "donde": [
         {
           "cadena": "Cine Colombia",
-          "sede": "Viva Envigado · Vizcaya",
+          "sede": "Vizcaya",
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
           ],
           "url": "https://www.cinecolombia.com/peliculas/juste-une-illusion"
         }
@@ -912,7 +1053,7 @@
       "imdb": {
         "id": "tt36842933",
         "nota": 7.2,
-        "votos": 2976,
+        "votos": 3115,
         "dudoso": true
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BY2Q0NGI3MDYtYmY1Mi00ZGFhLTk0YTYtZGZmOGVjM2ViNTZlXkEyXkFqcGc@._V1_UX192_.jpg",
@@ -955,12 +1096,10 @@
           "idioma": "Subtitulada",
           "idioma_confirmado": true,
           "fechas": [
-            "2026-12-26",
-            "2026-12-29"
+            "2027-01-02"
           ],
           "funciones": [
-            "2026-12-26 18:30",
-            "2026-12-29 15:40"
+            "2027-01-02 13:30"
           ],
           "url": "https://www.elmamm.org/producto/wildwood/"
         }
@@ -970,8 +1109,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg",
       "imdb": {
         "id": "tt2056785",
-        "nota": 8.4,
-        "votos": 48874
+        "nota": 8.3,
+        "votos": 53440
       },
       "poster_imdb": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_UX192_.jpg"
     }
@@ -980,28 +1119,28 @@
     {
       "nombre": "Cine Colombia",
       "url": "https://www.cinecolombia.com/cartelera/medellin",
-      "estado": "Leída el 2026-12-24 desde su API, en las 6 sedes de Medellín."
+      "estado": "Leída el 2026-12-31 desde su API, en las 6 sedes de Medellín."
     },
     {
       "nombre": "Procinal (Terminal del Sur)",
       "url": "https://www.procinal.com.co/ciudad/medellin",
-      "estado": "Leída el 2026-12-24: 0 entradas leídas; 0 en idioma original."
+      "estado": "Leída el 2026-12-31: 0 entradas leídas; 0 en idioma original."
     },
     {
       "nombre": "Cinemark",
       "url": "https://www.cinemark.com.co/cartelera/medellin",
-      "estado": "Leída el 2026-12-24: 7 películas en cartelera; 6 sedes con función en idioma original (todos los días que publica su web)."
+      "estado": "Leída el 2026-12-31: 6 películas en cartelera; 9 sedes con función en idioma original (todos los días que publica su web)."
     },
     {
       "nombre": "Colombo Americano",
       "url": "https://www.colombomedellin.edu.co/programacion-por-salas/",
-      "estado": "Leída el 2026-12-24: 0 películas con función en los próximos 8 días."
+      "estado": "Leída el 2026-12-31: 0 películas con función en los próximos 8 días."
     },
     {
       "nombre": "MAMM (cine)",
       "url": "https://www.elmamm.org/cine/",
-      "estado": "Leída el 2026-12-24: 18 fichas leídas; 10 con función en los próximos 8 días."
+      "estado": "Leída el 2026-12-31: 21 fichas leídas; 8 con función en los próximos 8 días."
     }
   ],
-  "imdb_leido": "2026-12-24"
+  "imdb_leido": "2026-12-31"
 }
